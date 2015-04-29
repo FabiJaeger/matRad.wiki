@@ -77,7 +77,10 @@ The **parameter** field contains the information about the threshold dose and th
 
 <a name="exponent" /a>
 The **exponent** field contains the exponent _a_ for the EUD-method (see [type](#type)).  
-For _a_ = ∞, the EUD is equal to the maximal dose, and for _a_ = −∞, the EUD is equal to the minimal dose. For _a_ = 1, the EUD is equal to the arithmetic mean, and for _a_ = 0, it is equal to the geometric mean.
+
+| _a_ = ∞	| _a_ = −∞  	| _a_ = 1 	| _a_ = 0  	|
+|:-:	|:-:	|:-:	|:-:	|
+| EUD is equal to the maximal dose  	| EUD is equal to the minimal dose  	| EUD is equal to the arithmetic mean  	| EUD is equal to the geometric mean  	|
 
 ***
 
