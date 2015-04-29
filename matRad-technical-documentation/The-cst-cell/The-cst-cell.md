@@ -54,15 +54,17 @@ As the same voxel can be covered by more than one VOI, the overlap priority (see
 <a name="DoseParam" /a>
 ## Dose parameters
 
-Inside this struct there are 3 fields (see [screenshot-_square deviation_](#doseScreenshot) and [sceenshot-_EUD_](#EUDscreenshot)): 
-	- the [parameter](#parameter)
-	- the [type](#type) 
-	- the [exponent](#exponent).  
+Inside this struct there are 3 fields (see [screenshot-_square deviation_](#doseScreenshot) and [sceenshot-_EUD_](#EUDscreenshot)):
+* the [parameter](#parameter)
+* the [type](#type) 
+* the [exponent](#exponent).  
 
 <a name="doseScreenshot" /a>
 [[/images/cstCellDoseParametersScreenshot.png]]
 <a name="EUDscreenshot" /a>
 [[/images/cstCellDoseParametersScreenshot2.png]]
+
+***
 
 <a name="parameter" /a>
 The **parameter** field contains the information about the threshold dose and the penalty for each VOI:
@@ -71,9 +73,13 @@ The **parameter** field contains the information about the threshold dose and th
 |---	|---	|
 |   penalty value	| threshold value  	|
 
+***
+
 <a name="exponent" /a>
 The **exponent** field contains the exponent _a_ for the EUD-method (see [type](#type)).  
 For _a_ = ∞, the EUD is equal to the maximal dose, and for _a_ = −∞, the EUD is equal to the minimal dose. For _a_ = 1, the EUD is equal to the arithmetic mean, and for _a_ = 0, it is equal to the geometric mean.
+
+***
 
 <a name="type" /a>
 The **type** field contains the information about how to treat deviations from the threshold dose:
