@@ -1,4 +1,4 @@
-The constraints of all defined volumes of interest (VOIs) are stored inside the [cst-cell](#cell). It is structured as follows:
+﻿The constraints of all defined volumes of interest (VOIs) are stored inside the [cst-cell](#cell). It is structured as follows:
 
 <a name="cell" /a>
 _Screenshot of the cst-cell:_  
@@ -54,7 +54,10 @@ As the same voxel can be covered by more than one VOI, the overlap priority (see
 <a name="DoseParam" /a>
 ## Dose parameters
 
-Inside this struct there are 3 fields (see [screenshot-_square deviation_](#doseScreenshot) and [sceenshot-_EUD_](#EUDscreenshot)): the [parameter](#parameter), the [type](#type) and the [exponent](#exponent).  
+Inside this struct there are 3 fields (see [screenshot-_square deviation_](#doseScreenshot) and [sceenshot-_EUD_](#EUDscreenshot)): 
+	- the [parameter](#parameter)
+	- the [type](#type) 
+	- the [exponent](#exponent).  
 
 <a name="doseScreenshot" /a>
 [[/images/cstCellDoseParametersScreenshot.png]]
