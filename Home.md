@@ -3,7 +3,7 @@
 
 This wiki is the main source of information for **users working** with, and **developers contributing** to matRad.  
 If you do not already have a local copy of matRad or you want to know how to get started, have a look at the [Quick Setup](Setting-up-matRad).  
-For detailed technical information about matRad and it's functions please check out the [[Technical Documentation|matRad-technical-documentation]].
+For detailed technical information about matRad and its functions please check out the [[Technical Documentation|matRad-technical-documentation]].
 
 ## Quick navigation
  
