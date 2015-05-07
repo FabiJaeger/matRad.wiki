@@ -12,7 +12,7 @@ In particular. we provide functionalities for
 * Photon dose calculation
 * Proton dose calculation
 * Carbon ion dose calculation (including 3D RBE modeling)
-* Inverse planning (based on physical dose and biological effect)
+* Inverse planning (based on physical dose, biological effect, or RBE-weighted dose)
 * Multileaf collimator sequencing
 * Basic treatment plan visualization and evaluation
 
