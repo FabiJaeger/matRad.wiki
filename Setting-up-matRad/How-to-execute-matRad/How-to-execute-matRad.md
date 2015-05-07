@@ -111,7 +111,7 @@ Once the sequencing is finished, the new dose distribution is calculated and vis
 [[/images/sequencingVisScreenshot.png | width = 650px]]
 
 <a name="DVH" />
-**7. calculate DVH and conformity index**
+**7. calculate DVH**
 
 In this section the Dose-Volume-Histograms are calculated and visualized.
 
