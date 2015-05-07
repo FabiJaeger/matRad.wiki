@@ -76,7 +76,7 @@ The Command Window should show you the progress
 <a name="doseCalc" />
 **3. dose calculation**
 
-In this section the Dij-matrix for the defined beam angles is calculated.
+In this section the dose influence matrix for the defined beam angles is calculated.
 
 [[/images/doseCalcScreenshot.png]]
 
@@ -84,18 +84,10 @@ Again the progress should be shown in the Command Window.
 
 [[/images/doseCalcProgScreenshot.png]]
 
-<a name="doseVis" />
-**4. dose visualization**
-
-In this section the dose is calculated using default bixel weights of 1. The resulting dose distribution is then visualized.
-
-[[/images/doseVisScreenshot.png]]
-[[/images/doseVisScreenshot2.png | width = 650px]]
-
 <a name="invPlanning" />
-**5. inverse planning for IMRT**
+**5. Fluence optimization**
 
-In this section the inverse planning is executed to find the bixel weights minimizing the objective function.
+In this section the fluence is optimized to find the bixel  (photons) or spot (protons/carbon) weights minimizing the objective function.
 
 [[/images/invPlanningScreenshot.png]]
 
@@ -110,7 +102,7 @@ Once the objective function is minimized, the dose distribution, using the optim
 <a name="sequencing" />
 **6. sequencing**
 
-For photon IMRT the application of a multileaf collimator is necessary. By sequencing the applicable dose distribution can be simulated. The fourth input of _matRad_xiaLeafSequencing(wOpt,stf,pln,**7**,0)_ is the number of stratification levels. You can adjust this number to use the number of levels you want.
+For photon IMRT the application of a multileaf collimator is necessary. By sequencing the applicable dose distribution can be simulated. The third input of _matRad_xiaLeafSequencing(wOpt,stf,**7**,0)_ is the number of stratification levels. You can adjust this number to use the number of levels you want.
 
 [[/images/sequencingScreenshot.png]]
 
@@ -121,7 +113,7 @@ Once the sequencing is finished, the new dose distribution is calculated and vis
 <a name="DVH" />
 **7. calculate DVH and conformity index**
 
-In this section the Dose-Volume-Histogram and the conformity index are calculated and visualized.
+In this section the Dose-Volume-Histograms are calculated and visualized.
 
 [[/images/DVHScreenshot.png]]
 
