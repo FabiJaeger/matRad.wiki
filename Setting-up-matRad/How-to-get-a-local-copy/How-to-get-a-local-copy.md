@@ -10,11 +10,11 @@ To get a local copy of [matRad](https://github.com/e0404/matRad) you have two op
 
 To get a copy of matRad you can either download the *.zip folder from the [matRad repository on Github](https://github.com/e0404/matRad) or use [this link](https://github.com/e0404/matRad/archive/master.zip).
 
-Once you downloaded the matRad.zip folder you can unzip the files to your desired location.
+Once you downloaded the matRad.zip folder you can unzip the files to your desired location and [execute matRad](https://github.com/e0404/matRad/wiki/How-to-execute-matRad).
 
 <a name="getCopy2" />
 **Cloning the matRad Repository**
 
-If you wish to use the matRad repository you need to clone it. It is recommended to first fork the repository, otherwise you will not be able to push changes to the online repository (unless you are a collaborator).
+For more sophisticated code development and collaboration with the matRad development team, we recommend using the git workflow. If you have never worked with a git repository, you might want to have a look at the [github guides](https://guides.github.com/).
 
-To clone the repository you can either use the url (see [Cloning a repository](https://help.github.com/articles/cloning-a-repository/)) to download the files via the command line or click the "Clone in Desktop" button. Both options are provided on the [matRad github page](https://github.com/e0404/matRad).
+If you want to use the git workflow, the first step is to [fork](https://help.github.com/articles/fork-a-repo/) the matRad repository. Afterwards you can [clone](https://help.github.com/articles/cloning-a-repository/) your fork of matRad and locally [execute](https://github.com/e0404/matRad/wiki/How-to-execute-matRad) the code and work on code developments. Having your personal fork on github has the advantage, that you can keep track of your own developments, constantly receive updates from the master git repository, and eventually send pull requests for your changes to be incorporated in the master git repository. We are excited about any potential contribution. What are you waiting for?
