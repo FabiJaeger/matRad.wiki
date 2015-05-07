@@ -3,9 +3,9 @@
 <a name="Features" />
 ## Features
 matRad comprises
-* a set of MATLAB functions to model the entire treatment planning workflow,
-* example patient data, and 
-* physical and biological base data for all required computations.
+* MATLAB functions to model the entire treatment planning workflow,
+* Example patient data 
+* Physical and biological base data for all required computations.
 
 In particular. we provide functionalities for
 * Ray tracing
