@@ -3,4 +3,5 @@
 To get matRad runing you need to:
 
 1. [Get a local copy of matRad](How-to-get-a-local-copy)
-2. [Execute the matRad script in MATLAB](How-to-execute-matRad)
+2. a) [Execute the matRad script](How-to-execute-matRad)
+2. b) [Operate the matRad GUI](How-to-execute-matRadGUI)
