@@ -3,20 +3,23 @@
 - [About matRad](about-matRad)
 - [Setting up matRad](Setting up matRad)
 - [**Technical Documentation**](matRad-technical-documentation)  
-	- **Sections:**
-		- [Patient parameters](Patient-parameters)
-		- [Generating steering file](Generating-a-steering-file)
-		- [Calculating dose-influence matrix (Dij)](Calculating-the-dose-influence-matrix)
-		- [Inverse planning](Inverse-planning)
-		- [Sequencing](Sequencing)
-		- [Dose visualization](Visualizing-the-dose-distribution)
-		- [DVH and conformity index](DVH-and-conformity-index)
+	
+	- [Set treatment plan parameters](Set-treatment-plan-parameters)
+	- [Dose influence matrix calculation](Dose influence-matrix-calculation)
+	- [Fluence optimization](Fluence-optimization)
+	- [Visualization](Visualization)
+		
+	- **Additional information:**
+		- [matRad coordinate system](The-matRad-coordinate-system)
 		- [List of all matRad functions](List-of-all-matRad-functions)
+
   	- **Variables:**
+		- [Treatment plan information (pln-struct)](The-pln\-struct)
 		- [CT-data (ct-struct)](The-ct\-struct)
-		- [Constraints (cst-cell)](The-cst-cell)
+		- [Structure sets, inverse planning objectives, and other meta-information (cst-cell)](The-cst-cell)
 		- [Steering information (stf-struct)](The-stf-struct)
-		- [Particle base data (baseData-struct)](The-baseData-struct)
+		- [Dose influence data (dij-struct)](The-dij\-struct)
+		- [Resulting dose distribution(result-struct)](The-result\-struct)
 
 **Useful resources**  
 
