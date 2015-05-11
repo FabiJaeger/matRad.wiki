@@ -6,8 +6,8 @@ On this page you can find an alphabetical list of all MATLAB functions, includin
  :----------------------------------------------------------------------|----------------------------------------
  [**matRad.m**](matRad.m)						| This is the main script that is used to run matRad and call all required functions.
  [**matRad_addMargin.m**](matRad_bioObjFunc.m)				| Function to add a margin in x,y and z direction to the specified VOI
- [**matRad_bioObjFunc.m**](matRad_bioObjFunc.m)				| Function returns the objective function value and it's gradient, with respect to the biological effect, for a given set of beam weights.
-[**matRad_bioObjFuncRBExD.m**](matRad_bioObjFunc.m)				| Function returns the objective function value and it's gradient, with respect to the biological effective dose, for a given set of beam weights.
+ [**matRad_bioObjFunc.m**](matRad_bioObjFunc.m)				| Function returns the objective function value and its gradient, with respect to the biological effect, for a given set of beam weights.
+[**matRad_bioObjFuncRBExD.m**](matRad_bioObjFunc.m)				| Function returns the objective function value and its gradient, with respect to the biological effective dose, for a given set of beam weights.
  [**matRad_calcDVH.m**](matRad_calcDVH.m)				| Function to calculate the points of a DVH (dose-volume-histogram) for all given VOIs (volumes of interest). The results are displayed together with several dose parameters.
  [**matRad_calcLQParameter.m**](matRad_calcLQParameter.m)		| Function to calculate the &#945;- and &#946;-values at a certain depth in dependence on the tissue type and radiation mode.
  [**matRad_calcParticleDose.m**](matRad_calcParticleDose.m)		| Function creates the Dij-struct (containing the dose-influence-matrix) for the given patient and beam configuration when using protons or carbon ions.
