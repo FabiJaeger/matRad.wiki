@@ -2,17 +2,14 @@
 
 - [About matRad](about-matRad)
 - [Setting up matRad](Setting up matRad)
-- [**Technical Documentation**](matRad-technical-documentation)  
-	
+- [**Technical Documentation**](matRad-technical-documentation)	
 	- [Set treatment plan parameters](Set-treatment-plan-parameters)
 	- [Dose influence matrix calculation](Dose influence-matrix-calculation)
 	- [Fluence optimization](Fluence-optimization)
-	- [Visualization](Visualization)
-		
+	- [Visualization](Visualization)		
 	- **Additional information:**
 		- [matRad coordinate system](The-matRad-coordinate-system)
 		- [List of all matRad functions](List-of-all-matRad-functions)
-
   	- **Variables:**
 		- [Treatment plan information (pln-struct)](The-pln\-struct)
 		- [CT-data (ct-struct)](The-ct\-struct)
