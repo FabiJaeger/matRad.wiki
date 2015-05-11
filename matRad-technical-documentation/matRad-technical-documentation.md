@@ -22,7 +22,7 @@ The technical documentation gives an overview of the main structure of matRad:
 **[List of all matRad functions](List-of-all-matRad-functions)**
 
 <a name="variables" /a>
-##Most important Matlab variables used in [[https://rawgit.com/wiki/e0404/matRad/images/matrad_blank.svg | height = 25px]]
+##[[https://rawgit.com/wiki/e0404/matRad/images/matrad_blank.svg | height = 25px]]'s most important Matlab variables
 
 **[Treatment plan information (pln-struct)](The-pln\-struct)**
 
