@@ -1,3 +1,5 @@
+
+
 The technical documentation gives an overview of the main structure of matRad:
 
 [[/images/technicalWorkflow.png]]
@@ -13,9 +15,9 @@ The technical documentation gives an overview of the main structure of matRad:
 
 **[Visualization](Visualization)**
 
-**[matRad coordinate system](matRad-coordinate-system)**
+## Addtional information
 
-**[List of all matRad functions](List-of-all-matRad-functions)**
+**[matRad coordinate system](matRad-coordinate-system)**
 
 **[List of all matRad functions](List-of-all-matRad-functions)**
 
