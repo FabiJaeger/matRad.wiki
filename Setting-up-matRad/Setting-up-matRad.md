@@ -1,6 +1,9 @@
 ﻿## This is the quick setup guide for matRad
 
-To get matRad runing you need to:
+To get matRad runing you need to
 
-1. [Get a local copy of matRad](How-to-get-a-local-copy)
-2. [Execute the matRad script](How-to-execute-matRad) or [use the matRad GUI](How-to-execute-matRadGUI)
+1. [get a local copy of matRad](How-to-get-a-local-copy)
+
+afterwards you have two opens to run matRad
+
+2. [Use the matRad GUI](How-to-execute-matRadGUI) or [Execute the matRad script](How-to-execute-matRad)
