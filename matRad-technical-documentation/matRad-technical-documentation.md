@@ -5,19 +5,17 @@ The technical documentation gives an overview of the main structure of matRad:
 <a name="sections" /a>
 ##Sections of the [[https://rawgit.com/wiki/e0404/matRad/images/matrad_blank.svg | height = 25px]]-script
 
-**[Patient parameters](Patient-parameters)**
+**[Set treatment plan parameters](Set-treatment-plan-parameters)**
 
-**[Generating steering file](Generating-a-steering-file)**
+**[Dose influence matrix calculation](Dose-influence-matrix-calculation)**
 
-**[Calculating dose-influence matrix (Dij)](Calculating-the-dose-influence-matrix)**
+**[Fluence optimization](Fluence-optimization)**
 
-**[Inverse planning](Inverse-planning)**
+**[Visualization](Visualization)**
 
-**[Sequencing](Sequencing)**
+**[matRad coordinate system](matRad-coordinate-system)**
 
-**[Dose visualization](Visualizing-the-dose-distribution)**
-
-**[DVH and conformity index](DVH-and-conformity-index)**
+**[List of all matRad functions](List-of-all-matRad-functions)**
 
 **[List of all matRad functions](List-of-all-matRad-functions)**
 
@@ -35,7 +33,3 @@ The technical documentation gives an overview of the main structure of matRad:
 **[Dose influence data (dij-struct)](The-dij-struct)**
 
 **[Resulting dose distribution(result-struct)](The-result-struct)**
-
-**[Particle base data (particle-baseData-struct)](The-particle-baseData-struct)**
-
-**[Photon dose calculation base data (baseData-struct)](The-baseData-struct)**
