@@ -16,7 +16,7 @@ _Screenshot of the cst-cell:_
 <a name="VolInd" /a>
 ## VOI index
 
-All defined VOIs are enumerated starting with 0. These indices are used to identify the organ during the treatment planning.
+All defined VOIs are enumerated starting with 0.
 
 <a name="VolName" /a>
 ## VOI name
