@@ -23,6 +23,7 @@ On this page you can find an alphabetical list of all MATLAB functions, includin
  [**matRad_objFunc.m**](matRad_objFunc.m)				| Function returns the objective function value and it's gradient for a given set of beam weights.
  [**matRad_optimize.m**](matRad_optimize.m)				| Function uses the LBSGF algorithm to minimize the objective function with respect to the bixel weights and returns the optimized weights.
  [**matRad_progress.m**](matRad_progress.m)				| Function to print the progress of a loop into the command window.
- [**matRad_siddonRayTracer.m**](matRad_siddonRayTracer.m)		| Funciton calculates the radiological depths along a central ray.
+ [**matRad_setOverlapPriorities.m**](matRad_setOverlapPriorities.m)	| Function takes overlap priorities into account. Each voxel will get an unambiguous assignment
+ [**matRad_siddonRayTracer.m**](matRad_siddonRayTracer.m)		| Function calculates the radiological depths along a central ray.
  [**matRad_visCtDose.m**](matRad_visCtDose.m)				| Function displays the patient ct and visualizes the dose distribution. Several options allow the visualization of different parameters.
  [**matRad_xiaLeafSequencing.m**](matRad_xiaLeafSequencing.m)		| Function simulates the sequencing of the MLC (multileaf collimator) with a given set of dose levels.
