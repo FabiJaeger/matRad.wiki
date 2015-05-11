@@ -11,7 +11,7 @@
 **[Visualization](Visualization)**
 
 <a name="addInfo" /a>
-## Addtional information
+## Additional information
 
 **[matRad coordinate system](matRad-coordinate-system)**
 
