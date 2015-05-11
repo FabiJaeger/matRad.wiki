@@ -20,14 +20,20 @@
 <a name="variables" /a>
 ##[[https://rawgit.com/wiki/e0404/matRad/images/matrad_blank.svg | height = 25px]]'s most important Matlab variables
 
-**[Treatment plan information (pln-struct)](The-pln\-struct)**
+**[pln-struct](The-pln\-struct)**
+Treatment plan information 
 
-**[CT-data (ct-struct)](The-ct\-struct)**
+**[ct-struct](The-ct\-struct)**
+CT-data.
 
-**[Structure sets, inverse planning objectives, and other meta-information (cst-cell array)](The-cst-cell)**
+**[cst-cell array](The-cst-cell)**
+Structure sets, inverse planning objectives, and other meta-information
 
-**[Steering information (stf-struct)](The-stf-struct)**
+**[stf-struct](The-stf-struct)**
+Steering information
 
-**[Dose influence data (dij-struct)](The-dij-struct)**
+**[dij-struct](The-dij-struct)**
+Dose influence data
 
-**[Resulting dose distribution (ResultGUI-struct)](The-result-struct)**
+**[resultGUI-struct](The-result-struct)**
+Resulting dose distribution, RBE cube etc..
