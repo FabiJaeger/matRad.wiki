@@ -51,7 +51,7 @@ As the same voxel can be covered by more than one VOI, an overlap priority (see 
 | **&#946;<sub>X<sub/>** | &#946; is the quadratic parameter of the linear-quadratic model, here the constant value for a photon irradiation is given. It is used to check the consistency of the [baseData-struct](The-baseData-struct) and the [cst](The-cst-cell) settings, and to calculate the reference effect in the [biological objective function](matRad_bioObjFunc.m). |
 | **Priority** | The overlap priority defines to which VOI a voxel belongs, if there are several VOIs covering the same voxel. If the overlap priority is the same for two VOIs, "overlapping" voxels are considered twice (once for each VOI) during the calculation of the objective function value. |
 
-Note that the tissue class, &#945, and &#946 are only considered during biological optimization for carbon ion therapy.
+Note that the tissue class, &#945;, and &#946; are only considered during biological optimization for carbon ion therapy.
 
 <a name="DoseParam" /a>
 ## Dose objectives
