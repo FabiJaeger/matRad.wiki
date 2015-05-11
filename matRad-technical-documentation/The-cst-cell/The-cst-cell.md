@@ -11,7 +11,7 @@ _Screenshot of the cst-cell:_
 |   **3**	| [**VOI type**](#VolType) | Specification whether the VOI is an organ at risk (OAR), a target volume or should be ignored  |
 |   **4**	| [**Voxel indices**](#VoxInd) | Vector containing the indices of all voxels of the CT that are covered by the VOI	|
 |   **5**	| [**Tissue parameters**](#TissParam) | Structure containing information about the tissue of the VOI and it's overlap priority |
-|   **6**	| [**Dose parameters**](#DoseParam) | Structure containing information about the constraints used to calculate the objective function value |
+|   **6**	| [**Dose objectives**](#DoseParam) | Structure containing information about the constraints used to calculate the objective function value |
 
 <a name="VolInd" /a>
 ## VOI index
@@ -51,7 +51,7 @@ As the same voxel can be covered by more than one VOI, an overlap priority (see 
 | **&#946;<sub>X<sub/>** | &#946; is the quadratic parameter of the linear-quadratic model, here the constant value for a photon irradiation is given. It is used to check the consistency of the [baseData-struct](The-baseData-struct) and the [cst](The-cst-cell) settings, and to calculate the reference effect in the [biological objective function](matRad_bioObjFunc.m). |
 | **Priority** | The overlap priority defines to which VOI a voxel belongs, if there are several VOIs covering the same voxel. If the overlap priority is the same for two VOIs, "overlapping" voxels are considered twice (once for each VOI) during the calculation of the objective function value. |
 
-Note that the tissue class, &#945;<sub>X<sub/>, and &#946;<sub>X<sub/> are only considered during biological optimization for carbon ion therapy.
+Note that the tissue class, &#945, and &#946 are only considered during biological optimization for carbon ion therapy.
 
 <a name="DoseParam" /a>
 ## Dose objectives
@@ -60,44 +60,13 @@ Within this struct, matRad stores the objectives definied for inverse planning. 
 
 |   Type	        |   Effect on the objective function	|
 |---	                |---	|
-| **square underdosing**  	| Only dose values lower than the threshold dose for this VOI are considered for the objective function. The deviations are squared, multiplied with the penalty value and added to the objective function value. To compensate for bigger contributions to the objective function by larger VOIs (volume &#8801; number of voxels), the penalty is divided by the number of voxels of the VOI.  	|
-| **square overdosing**  	| Only dose values larger than the threshold dose for this VOI are considered for the objective function. The deviations are squared, multiplied with the penalty value and added to the objective function value. To compensate for bigger contributions to the objective function by larger VOIs (volume &#8801; number of voxels), the penalty is divided by the number of voxels of the VOI.  	|
-| **square deviation**  	| Both dose values larger and smaller than the threshold dose for this VOI are considered for the objective function. All deviations are squared, multiplied with the penalty value and added to the objective function value. To compensate for bigger contributions to the objective function by larger VOIs (volume &#8801; number of voxels), the penalty is divided by the number of voxels of the VOI.   	|
-| **mean**  	        | This method is only available, when using the physical optimization. All dose values inside this VOI are weighted with the specified, and normalized (see above), penalty (for this method no threshold dose is defined) and added to the objective function value.   	|
-| **EUD**  	                | EUD is the abbreviation for equivalent uniform dose. For this method a penalty and an exponent _a_ have to be defined. For the calculation of the objective function value the dose in each voxel is taken to the power of _a_. Then the sum of all these values is taken (&#8721; D<sub>i</sub><sup>a</sup> ) and divided by the number of voxels. The _a_-th root of this value is then multiplied with the penalty and added to the objective function value. This method is only available for the physical optimization.	|
+| **square underdosing**  	| Only dose values lower than the threshold dose for this VOI are considered for the objective function. The deviations are squared, multiplied with the weighting factor and added to the objective function value. The penalty is normalized to the number of voxels per VOI.  	|
+| **square overdosing**  	| Only dose values larger than the threshold dose for this VOI are considered for the objective function. The deviations are squared, multiplied with the weighting factor and added to the objective function value. TThe penalty is normalized to the number of voxels per VOI.  	  	|
+| **square deviation**  	| All deviation from a reference dose for this VOI are considered for the objective function. All deviations are squared, multiplied with the weighting factor and added to the objective function value. The penalty is normalized to the number of voxels per VOI.  	  	|
+| **mean**  	        | All dose values inside this VOI are weighted with the specified, and normalized (see above), weighting factor (for this method no threshold dose is defined) and added to the objective function value.   	|
+| **EUD**  	                | EUD is the abbreviation for equivalent uniform dose. For this method a weighting factor and an exponent _a_ have to be defined. For the calculation of the objective function value the dose in each voxel is taken to the power of _a_. Then the sum of all these values is taken (&#8721; D<sub>i</sub><sup>a</sup> ) and divided by the number of voxels. The _a_-th root of this value is then multiplied with the weighting factor and added to the objective function value. |
 
-matRad distinguishes between different objectives according to the field 'type'. The relative weighting of the objective within the overall objective function correpsonds to the first parameter; potential additional paramaters (e.g. a reference dose for the squared deviation dose or and exponent for EUD) are concatenated to the parameter vector.
-
-Inside this struct there are 3 fields (see [screenshot-_square deviation_](#doseScreenshot) and [sceenshot-_EUD_](#EUDscreenshot)):
-* the [parameter](#parameter)
-* the [type](#type) 
-* the [exponent](#exponent).  
+matRad distinguishes between different objectives according to the field **type**. The relative weighting of the objective within the overall objective function correpsonds to the first parameter; potential additional paramaters (e.g. a reference dose for the squared deviation dose or and exponent for EUD) are concatenated to the parameter vector. Below you see an example objective struct defining a squared devation objective with weighting factor 100 and a reference dose of 5 Gy.
 
 <a name="doseScreenshot" /a>
 [[/images/cstCellDoseParametersScreenshot.png]]
-<a name="EUDscreenshot" /a>
-[[/images/cstCellDoseParametersScreenshot2.png]]
-
-***
-
-<a name="parameter" /a>
-The **parameter** field contains the information about the threshold dose and the penalty for each VOI:
-
-|  Parameter 1 	| Parameter 2  	|
-|---	|---	|
-|   penalty value	| threshold value  	|
-
-***
-
-<a name="exponent" /a>
-The **exponent** field contains the exponent _a_ for the EUD-method (see [type](#type)).  
-
-| _a_ = ∞	| _a_ = −∞  	| _a_ = 1 	| _a_ = 0  	|
-|:-:	|:-:	|:-:	|:-:	|
-| EUD is equal to the maximal dose  	| EUD is equal to the minimal dose  	| EUD is equal to the arithmetic mean  	| EUD is equal to the geometric mean  	|
-
-***
-
-<a name="type" /a>
-The **type** field contains the information about how to treat deviations from the threshold dose:
-
