@@ -1,4 +1,4 @@
-SO far nobody dared to ask a question.
+So far nobody dared to ask a question.
 
 What are you waiting for?
 
