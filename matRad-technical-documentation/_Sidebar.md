@@ -16,7 +16,7 @@
 		- [Structure sets, inverse planning objectives, and other meta-information (cst-cell)](The-cst-cell)
 		- [Steering information (stf-struct)](The-stf-struct)
 		- [Dose influence data (dij-struct)](The-dij\-struct)
-		- [Resulting dose distribution(result-struct)](The-result\-struct)
+		- [Resulting dose distribution(ResultGUI-struct)](The-result\-struct)
 
 **Useful resources**  
 
