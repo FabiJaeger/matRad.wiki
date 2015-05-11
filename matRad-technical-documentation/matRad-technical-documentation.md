@@ -29,4 +29,4 @@
 
 **[Dose influence data (dij-struct)](The-dij-struct)**
 
-**[Resulting dose distribution(result-struct)](The-result-struct)**
+**[Resulting dose distribution (ResultGUI-struct)](The-result-struct)**
