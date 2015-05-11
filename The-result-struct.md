@@ -1,0 +1,1 @@
+The optimization output is declared as _resultGUI_ and contains at least two fields.The first field _w_ contains the optimized weights and the second field _physicalDose_ holds the physical dose dose cube.  
