@@ -1,6 +1,6 @@
 [[https://rawgit.com/wiki/e0404/matRad/images/matrad_blank.svg | height = 25px]] features a very modular and sequential design which is reflected in the [matRad script](How-to-execute-matRad). The four main parts of the matRad workflow are
 
-[[/images/matRad_steps.png | height = 400px]]
+[[/images/matRad_steps.png | height = 350px]]
 
 **[Set treatment plan parameters](Set-treatment-plan-parameters)**
 
