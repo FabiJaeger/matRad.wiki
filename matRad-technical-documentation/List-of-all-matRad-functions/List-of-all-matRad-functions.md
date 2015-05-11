@@ -4,7 +4,8 @@ On this page you can find an alphabetical list of all MATLAB functions, includin
 
   MATLAB function							| Short description
  :----------------------------------------------------------------------|----------------------------------------
- [**matRad.m**](matRad.m)						| This is the main script that is used to run matRad and call all required functions.
+ [**matRad.m**](https://github.com/e0404/matRad/blob/master/matRad.m)	| This is the main script that is used to run matRad and call all required functions.
+ [**matRadGUI.m**](https://github.com/e0404/matRad/blob/master/matRadGUI.m) | This function launches the GUI which can be used to execute the matRad-script.
  [**matRad_addMargin.m**](matRad_bioObjFunc.m)				| Function to add a margin in x,y and z direction to the specified VOI
  [**matRad_bioObjFunc.m**](matRad_bioObjFunc.m)				| Function returns the objective function value and its gradient, with respect to the biological effect, for a given set of beam weights.
 [**matRad_bioObjFuncRBExD.m**](matRad_bioObjFunc.m)				| Function returns the objective function value and its gradient, with respect to the biological effective dose, for a given set of beam weights.
@@ -15,15 +16,19 @@ On this page you can find an alphabetical list of all MATLAB functions, includin
  [**matRad_calcPhotonDose.m**](matRad_calcPhotonDose.m)			| Function creates the Dij-struct (containing the dose-influence-matrix) for the given patient and beam configuration when using photons
  [**matRad_calcPhotonDoseBixel.m**](matRad_calcPhotonDoseBixel.m)	| Function calculates the dose deposition of a single ray of a certain beam. 
  [**matRad_calcRadGeoDists.m**](matRad_calcRadGeoDists.m)		| Function calculates the radiological depths and lateral distances.
+ [**matRad_engelLeafSequencing.m**](https://github.com/e0404/matRad/blob/master/matRad_engelLeafSequencing.m) | 
 [**matRad_fluenceOptimization.m**](matRad_fluenceOptimization.m)		| Function defines the objective function according to the chosen treatment options and starts the optimization (see matRad_optimize.m). Afterwards the results are stored in the matRadGUI struct.
  [**matRad_generateStf.m**](matRad_generateStf.m)			| Function uses the ct, cst, pln and machine-data to create the "steering file" (stf). The stf contains the information about the rays/dose spots covering the target volume.
  [**matRad_getIsoCenter.m**](matRad_getIsoCenter.m)			| Function reads out the coordinates of all target voxels and calculates the mean of the target voxel positions (= isocenter).
- [**matRad_modCst.m**](matRad_modCst.m)					| GUI to edit the parameters set in the cst (e.g. min/max dose, penalty,...)
  [**matRad_mxCalcDose.m**](matRad_mxCalcDose.m)				| Function calculates the actual dose distribution resulting from a given set of beam weights.
  [**matRad_objFunc.m**](matRad_objFunc.m)				| Function returns the objective function value and it's gradient for a given set of beam weights.
- [**matRad_optimize.m**](matRad_optimize.m)				| Function uses the LBSGF algorithm to minimize the objective function with respect to the bixel weights and returns the optimized weights.
  [**matRad_progress.m**](matRad_progress.m)				| Function to print the progress of a loop into the command window.
+ [**matRad_projectedLBFGS.m**](https://github.com/e0404/matRad/blob/master/matRad_projectedLBFGS.m) | 
  [**matRad_setOverlapPriorities.m**](matRad_setOverlapPriorities.m)	| Function takes overlap priorities into account. Each voxel will get an unambiguous assignment
  [**matRad_siddonRayTracer.m**](matRad_siddonRayTracer.m)		| Function calculates the radiological depths along a central ray.
- [**matRad_visCtDose.m**](matRad_visCtDose.m)				| Function displays the patient ct and visualizes the dose distribution. Several options allow the visualization of different parameters.
+ [**matRad_verifyGradient.m**](https://github.com/e0404/matRad/blob/master/matRad_verifyGradient.m) | 
  [**matRad_xiaLeafSequencing.m**](matRad_xiaLeafSequencing.m)		| Function simulates the sequencing of the MLC (multileaf collimator) with a given set of dose levels.
+
+[//]: # ( [**matRad_modCst.m**](matRad_modCst.m)					| GUI to edit the parameters set in the cst (e.g. min/max dose, penalty,...) )
+[//]: # ( [**matRad_optimize.m**](matRad_optimize.m) | Function uses the LBSGF algorithm to minimize the objective function with respect to the bixel weights and returns the optimized weights. )
+[//]: # ( [**matRad_visCtDose.m**](matRad_visCtDose.m)				| Function displays the patient ct and visualizes the dose distribution. Several options allow the visualization of different parameters. )
