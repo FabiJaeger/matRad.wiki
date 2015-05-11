@@ -24,7 +24,7 @@
 
 **[CT-data (ct-struct)](The-ct\-struct)**
 
-**[Structure sets, inverse planning objectives, and other meta-information (cst-cell)](The-cst-cell)**
+**[Structure sets, inverse planning objectives, and other meta-information (cst-cell array)](The-cst-cell)**
 
 **[Steering information (stf-struct)](The-stf-struct)**
 
