@@ -20,15 +20,17 @@ Geometric distances from the virtual radiation source and lateral distances to t
 
 ##Photons
 
+matRad uses a singular value decomposed pencil beam algorithm implemented according to [Bortfeld et al. (1993) Medical Physics](http://scitation.aip.org/content/aapm/journal/medphys/20/2/10.1118/1.597070). The functionalities are organized in the matRad functions [matRad_calcPhotonDose](https://github.com/e0404/matRad/blob/master/matRad_calcPhotonDose.m) and [matRad_calcPhotonDoseBixel](https://github.com/e0404/matRad/blob/master/matRad_calcPhotonDoseBixel.m).
+
 ###Base data
 
 ###Dose calculation algorithm
 
 **Approximations**
 
-For the photon dose calculation we assume a uniform primary fluence. While this should not have any impact on the resulting dose distributions, as we allow for intensity-modulation, this reduces the computation time because we only have to perform one convolution and we can compute the individual contributions from different bixels with the same kernel martcies (kernel1Mx, kernel2Mx, kernel3Mx).
+For the photon dose calculation we assume a uniform primary fluence. While this should not have any impact on the resulting dose distributions, as we allow for intensity-modulation, this reduces the computation time because we only have to perform one convolution and we can compute the individual contributions from different bixels with the same kernel martcies (kernel1Mx, kernel2Mx, kernel3Mx). An extension to inhomogeneous primary fluences is easily possible.
 
-An incorporation of an inhomogeneous primary fluence is easily possible.
+matRad only performs a ray tracing on the central ray of every bixel. For off axis voxels, the projected radiological depth on the central axis is used. While a ray tracing for every individual voxel would not increase computation time considerably (as the ray tracing could be re-used for all bixels of one beam direction) we chose this approach for consistency with particle dose calculation. Note that this approximation is naturally detoriating with increasing bixel width; if you want to modify matRad's photon dose calculation algorithm for larger fields you would have to adjust the ray tracing strategy accordingly.
 
 **Computational bottlenecks**
 
