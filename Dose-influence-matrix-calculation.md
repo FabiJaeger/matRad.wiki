@@ -16,6 +16,8 @@ Based on the steering information, matRad can compute dose for individual photon
 
 We perform an exact calculation of the radiological depth on the central axis for every bixel or pencil beam with a ray tracing algorithm in [matRad_siddonRayTracer](https://github.com/e0404/matRad/blob/master/matRad_siddonRayTracer.m) according to [Siddon (1985) Medical Physics](http://www.ncbi.nlm.nih.gov/pubmed/4000088).
 
+Geometric distances from the virtual radiation source and lateral distances to the central ray are computed by standard matrix vector algebra in [matRad_calcRadGeoDists](https://github.com/e0404/matRad/blob/master/matRad_calcRadGeoDists.m).
+
 ##Photons
 
 ###Base data
