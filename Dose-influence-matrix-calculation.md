@@ -2,9 +2,9 @@ matRad's dose calculation algoithms are split into two parts: First we determine
 
 #Steering information
 
-The steering information holds geometric information about the irradiation within the [stf struct](The-stf-struct).
+The steering information holds all geometric information about the irradiation within the [stf struct](../The-stf-struct).
 
-The steering information uses both the LPS coordinate system and a beam's eye view coordinate system in [mm]. Corrdinates in beam's eye view coordinate system are labeled accordingly; corrdinates in LPS corrdinate system do not have an extra label.
+The [stf struct](../The-stf-struct) uses both the LPS coordinate system and a beam's eye view coordinate system in [mm]. Corrdinates in beam's eye view coordinate system are labeled accordingly; corrdinates in LPS corrdinate system do not have an extra label.
 
 ##Ray and bixel concept
 
