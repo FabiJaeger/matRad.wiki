@@ -50,6 +50,8 @@ The base data files [protonBaseData](https://github.com/e0404/matRad/blob/master
 
 **Approximations**
 
+Besides the standard approximations made by pencil beam algorithms (i.e. factorization of lateral and depth dependent part, ray tracing only on central ray), we do not make any approximations for particle dose calculation.
+
 **Computational bottlenecks**
 
 For the particle dose calculation there are three main possibilities to speed up computations and reduce memory consumption
