@@ -26,6 +26,8 @@ Geometric distances from the virtual radiation source and lateral distances to t
 
 matRad uses a singular value decomposed pencil beam algorithm implemented according to [Bortfeld et al. (1993) Medical Physics](http://scitation.aip.org/content/aapm/journal/medphys/20/2/10.1118/1.597070). The functionalities are organized in the matRad functions [matRad_calcPhotonDose](https://github.com/e0404/matRad/blob/master/matRad_calcPhotonDose.m) and [matRad_calcPhotonDoseBixel](https://github.com/e0404/matRad/blob/master/matRad_calcPhotonDoseBixel.m).
 
+The dose delivered to a certain voxel _i_ from bixel _j_ is stored as dose influence matrix in the [dij struct](../The-dij-struct) using matlab's builtin double precision sparse matrix format.
+
 ###Base data
 
 The necessary measured base data, namely the kernel functions as described by [Bortfeld et al. (1993) Medical Physics](http://scitation.aip.org/content/aapm/journal/medphys/20/2/10.1118/1.597070) are stored in [photonPencilBeamKernels.mat](https://github.com/e0404/matRad/blob/master/photonPencilBeamKernels.mat) as matlab piecewise polynomial.
@@ -48,7 +50,15 @@ For the photon dose calculation there are three main possibilities to speed up c
 
 ###Dose calculation algorithm
 
+matRad facilitates a simple pencil beam model for particle dose calculations similar to the work of [Hong et al. (1996) Pysics in Medicine and Biology](http://iopscience.iop.org/0031-9155/41/8/005/). The dose at a particualr voxel is given as the product of a depth dependent part and a lateral part. For the depth dependent part, matRad uses tabulated depth dose curves for individual particle energies. For lateral beam broading, matRad uses a depth-dependent sigma of a Gaussian profile, which is also tabulated versus depth for all available beam energies.
+
+The dose delivered to a certain voxel _i_ from bixel _j_ is stored as dose influence matrix in the [dij struct](../The-dij-struct) using matlab's builtin double precision sparse matrix format.
+
 ###&#945;- and &#946;-matrix pre-computations
+
+For carbon ions, matRad also enables the computation of &#945;- and &#946;-matrices that can be used to compute three-dimensional dose weighted &#945;- and &#946;-distributions which can in turn be used to compute three-dimensional RBE distributions during inverse planning.
+
+matRad only models only variation of &#945; and &#946; with depth in [matRad_calcLQParameter](https://github.com/e0404/matRad/blob/master/matRad_calcLQParameter.m). Potential dependencies in lateral direction are not explicitly modeled.
 
 ###Base data
 
