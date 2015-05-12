@@ -26,7 +26,17 @@ Geometric distances from the virtual radiation source and lateral distances to t
 
 **Approximations**
 
+For the photon dose calculation we assume a uniform primary fluence. While this should not have any impact on the resulting dose distributions, as we allow for intensity-modulation, this reduces the computation time because we only have to perform one convolution and we can compute the individual contributions from different bixels with the same kernel martcies (kernel1Mx, kernel2Mx, kernel3Mx).
+
+An incorporation of an inhomogeneous primary fluence is easily possible.
+
 **Computational bottlenecks**
+
+For the photon dose calculation there are three main possibilities to speed up computations and reduce memory consumption
+
+1. It is possible to reduce the spatial resolution of the dose calculation in the patient CT by downsampling the CT data upon import. If you do this as a post-processing step, be aware you need to adjust the binary segmentations in the cst cell array accordingly.
+2. You can increase the variable _pln.bixelWidth_ in the [matRad script](https://github.com/e0404/matRad/blob/master/matRad.m) which effectively reduces the number of bixels which have to be computed approximately quadratically.
+3. You can reduce the radius around the central ray, around which dose in computed by adjusting the variable lateralCutOff in [matRad_calcPhotonDose](https://github.com/e0404/matRad/blob/master/matRad_calcPhotonDose.m). Currently this varibale is already set to 20mm which is quite tight so we do not recommend this. 
 
 ##Particles
 
@@ -39,3 +49,11 @@ Geometric distances from the virtual radiation source and lateral distances to t
 **Approximations**
 
 **Computational bottlenecks**
+
+For the particle dose calculation there are three main possibilities to speed up computations and reduce memory consumption
+
+1. It is possible to reduce the spatial resolution of the dose calculation in the patient CT by downsampling the CT data upon import. If you do this as a post-processing step, be aware you need to adjust the binary segmentations in the cst cell array accordingly.
+2. You can increase the variable _pln.bixelWidth_ in the [matRad script](https://github.com/e0404/matRad/blob/master/matRad.m) which effectively reduces the number of pencil beams which have to be computed approximately quadratically.
+3. You can reduce the radius around the central ray where dose is computed by adjusting the variable lateralCutOff in [matRad_calcParticleDose](https://github.com/e0404/matRad/blob/master/matRad_calcParticleDose.m).
+
+
