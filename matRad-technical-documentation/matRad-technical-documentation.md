@@ -13,6 +13,8 @@
 <a name="addInfo" /a>
 ## Additional information
 
+**[Scientific publications covering matRad](matRad-publications)**
+
 **[matRad coordinate system](matRad-coordinate-system)**
 
 **[List of all matRad functions](List-of-all-matRad-functions)**
