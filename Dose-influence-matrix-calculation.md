@@ -8,6 +8,8 @@ The [stf struct](../The-stf-struct) uses both the LPS coordinate system and a be
 
 ##Ray and bixel concept
 
+To be written down!
+
 #Dose influence data
 
 Based on the steering information, matRad can compute dose for individual photon bixels or proton/carbon ion pencil beams. The required geometric and radiological distances facilitate the same set of matRad functions.
