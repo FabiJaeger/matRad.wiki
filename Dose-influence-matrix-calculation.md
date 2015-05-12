@@ -20,19 +20,21 @@ Geometric distances from the virtual radiation source and lateral distances to t
 
 ##Photons
 
+###Dose calculation algorithm
+
 matRad uses a singular value decomposed pencil beam algorithm implemented according to [Bortfeld et al. (1993) Medical Physics](http://scitation.aip.org/content/aapm/journal/medphys/20/2/10.1118/1.597070). The functionalities are organized in the matRad functions [matRad_calcPhotonDose](https://github.com/e0404/matRad/blob/master/matRad_calcPhotonDose.m) and [matRad_calcPhotonDoseBixel](https://github.com/e0404/matRad/blob/master/matRad_calcPhotonDoseBixel.m).
 
 ###Base data
 
-###Dose calculation algorithm
+The necessary measured base data, namely the kernel functions as described by [Bortfeld et al. (1993) Medical Physics](http://scitation.aip.org/content/aapm/journal/medphys/20/2/10.1118/1.597070) are stored in [photonPencilBeamKernels.mat](https://github.com/e0404/matRad/blob/master/photonPencilBeamKernels.mat) as matlab piecewise polynomial.
 
-**Approximations**
+###Approximations
 
 For the photon dose calculation we assume a uniform primary fluence. While this should not have any impact on the resulting dose distributions, as we allow for intensity-modulation, this reduces the computation time because we only have to perform one convolution and we can compute the individual contributions from different bixels with the same kernel martcies (kernel1Mx, kernel2Mx, kernel3Mx). An extension to inhomogeneous primary fluences is easily possible.
 
 matRad only performs a ray tracing on the central ray of every bixel. For off axis voxels, the projected radiological depth on the central axis is used. While a ray tracing for every individual voxel would not increase computation time considerably (as the ray tracing could be re-used for all bixels of one beam direction) we chose this approach for consistency with particle dose calculation. Note that this approximation is naturally detoriating with increasing bixel width; if you want to modify matRad's photon dose calculation algorithm for larger fields you would have to adjust the ray tracing strategy accordingly.
 
-**Computational bottlenecks**
+###Computational bottlenecks
 
 For the photon dose calculation there are three main possibilities to speed up computations and reduce memory consumption
 
@@ -42,23 +44,22 @@ For the photon dose calculation there are three main possibilities to speed up c
 
 ##Particles
 
-###Base data
-
-The base data files [protonBaseData](https://github.com/e0404/matRad/blob/master/protonBaseData.mat) and [carbonBaseData](https://github.com/e0404/matRad/blob/master/carbonBaseData.mat) required for particle dose calculation include depth dose curves and tabulated lateral beam widths (as Gaussian sigmas) for a library of different energies. The proton base data has been computed based on an [analytical approximation for the Bragg curve](http://www.ncbi.nlm.nih.gov/pubmed/9434986) and [Highland's approximation for multiple Coulomb scattering](http://www.sciencedirect.com/science/article/pii/0168583X9395944Z). The carbon ion base data hase been Monte Carlo simulated for an idealized beam line without monitoring devices. Besides this physical information, the carbon ion base data also includes &#945; and &#946; tables that have been computed based on LEM IV.
-
 ###Dose calculation algorithm
 
 ###&#945;- and &#946;-matrix pre-computations
 
-**Approximations**
+###Base data
+
+The base data files [protonBaseData](https://github.com/e0404/matRad/blob/master/protonBaseData.mat) and [carbonBaseData](https://github.com/e0404/matRad/blob/master/carbonBaseData.mat) required for particle dose calculation include depth dose curves and tabulated lateral beam widths (as Gaussian sigmas) for a library of different energies. The proton base data has been computed based on an [analytical approximation for the Bragg curve](http://www.ncbi.nlm.nih.gov/pubmed/9434986) and [Highland's approximation for multiple Coulomb scattering](http://www.sciencedirect.com/science/article/pii/0168583X9395944Z). The carbon ion base data hase been Monte Carlo simulated for an idealized beam line without monitoring devices. Besides this physical information, the carbon ion base data also includes &#945; and &#946; tables that have been computed based on LEM IV.
+
+###Approximations
 
 Besides the standard approximations made by pencil beam algorithms (i.e. factorization of lateral and depth dependent part, ray tracing only on central ray), we do not make any approximations for particle dose calculation.
 
-**Computational bottlenecks**
+###Computational bottlenecks
 
 For the particle dose calculation there are three main possibilities to speed up computations and reduce memory consumption
 
 1. It is possible to reduce the spatial resolution of the dose calculation in the patient CT by downsampling the CT data upon import. If you do this as a post-processing step, be aware you need to adjust the binary segmentations in the cst cell array accordingly.
 2. You can increase the variable _pln.bixelWidth_ in the [matRad script](https://github.com/e0404/matRad/blob/master/matRad.m) which effectively reduces the number of pencil beams which have to be computed approximately quadratically.
 3. You can reduce the radius around the central ray where dose is computed by adjusting the variable _lateralCutOff_ in [matRad_calcParticleDose](https://github.com/e0404/matRad/blob/master/matRad_calcParticleDose.m).
-
