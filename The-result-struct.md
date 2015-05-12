@@ -4,7 +4,7 @@ Each field in the _resultGUI_ struct can easily accessed via Matlab's dot-operat
 In case of performing an biological optimization using carbon ions, the _resultGUI_ struct holds several additional cubes as fields:
 * _resultGUI.effect_ - represents the biological effect cube
 * _resultGUI.RBEWeightedDose_ - contains the biological effective dose = RBE x physical dose
-* _resultGUIRBE_ - holds the relative biological effectiveness cube
+* _resultGUI.RBE_ - holds the relative biological effectiveness cube
 * _resultGUI.alpha_ - represents the radiosensitivity parameter &#945;<sub>Particle</sub> cube stemming from the linear quadratic model 
 * _resultGUI.beta_  - represents the radiosensitivity parameter &#946;<sub>Particle</sub> cube stemming from the linear quadratic model
 
