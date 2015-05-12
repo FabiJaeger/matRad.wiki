@@ -58,7 +58,7 @@ The dose delivered to a certain voxel _i_ from bixel _j_ is stored as dose influ
 
 For carbon ions, matRad also enables the computation of &#945;- and &#946;-matrices that can be used to compute three-dimensional dose weighted &#945;- and &#946;-distributions which can in turn be used to compute three-dimensional RBE distributions during inverse planning.
 
-matRad only models only variation of &#945; and &#946; with depth in [matRad_calcLQParameter](https://github.com/e0404/matRad/blob/master/matRad_calcLQParameter.m). Potential dependencies in lateral direction are not explicitly modeled.
+matRad only models variations of &#945; and &#946; with depth in [matRad_calcLQParameter](https://github.com/e0404/matRad/blob/master/matRad_calcLQParameter.m). Potential dependencies in lateral direction are not explicitly modeled.
 
 ###Base data
 
