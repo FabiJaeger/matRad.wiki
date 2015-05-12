@@ -36,11 +36,13 @@ For the photon dose calculation there are three main possibilities to speed up c
 
 1. It is possible to reduce the spatial resolution of the dose calculation in the patient CT by downsampling the CT data upon import. If you do this as a post-processing step, be aware you need to adjust the binary segmentations in the cst cell array accordingly.
 2. You can increase the variable _pln.bixelWidth_ in the [matRad script](https://github.com/e0404/matRad/blob/master/matRad.m) which effectively reduces the number of bixels which have to be computed approximately quadratically.
-3. You can reduce the radius around the central ray, around which dose in computed by adjusting the variable lateralCutOff in [matRad_calcPhotonDose](https://github.com/e0404/matRad/blob/master/matRad_calcPhotonDose.m). Currently this varibale is already set to 20mm which is quite tight so we do not recommend this. 
+3. You can reduce the radius around the central ray, around which dose in computed by adjusting the variable _lateralCutOff_ in [matRad_calcPhotonDose](https://github.com/e0404/matRad/blob/master/matRad_calcPhotonDose.m). Currently this varibale is already set to 20mm which is quite tight so we do not recommend this. 
 
 ##Particles
 
 ###Base data
+
+The base data files [protonBaseData](https://github.com/e0404/matRad/blob/master/protonBaseData.mat) and [carbonBaseData](https://github.com/e0404/matRad/blob/master/carbonBaseData.mat) required for particle dose calculation include depth dose curves and tabulated lateral beam widths (as Gaussian sigmas) for a library of different energies. The proton base data has been computed based on an [analytical approximation for the Bragg curve](http://www.ncbi.nlm.nih.gov/pubmed/9434986) and [Highland's approximation for multiple Coulomb scattering](http://www.sciencedirect.com/science/article/pii/0168583X9395944Z). The carbon ion base data hase been Monte Carlo simulated for an idealized beam line without monitoring devices. Besides this physical information, the carbon ion base data also includes &#945; and &#946; tables that have been computed based on LEM IV.
 
 ###Dose calculation algorithm
 
@@ -54,6 +56,5 @@ For the particle dose calculation there are three main possibilities to speed up
 
 1. It is possible to reduce the spatial resolution of the dose calculation in the patient CT by downsampling the CT data upon import. If you do this as a post-processing step, be aware you need to adjust the binary segmentations in the cst cell array accordingly.
 2. You can increase the variable _pln.bixelWidth_ in the [matRad script](https://github.com/e0404/matRad/blob/master/matRad.m) which effectively reduces the number of pencil beams which have to be computed approximately quadratically.
-3. You can reduce the radius around the central ray where dose is computed by adjusting the variable lateralCutOff in [matRad_calcParticleDose](https://github.com/e0404/matRad/blob/master/matRad_calcParticleDose.m).
-
+3. You can reduce the radius around the central ray where dose is computed by adjusting the variable _lateralCutOff_ in [matRad_calcParticleDose](https://github.com/e0404/matRad/blob/master/matRad_calcParticleDose.m).
 
