@@ -5,7 +5,7 @@ _Screenshot of the ct-struct:_
 
 <a name="ct-cube"/>
 ## ct.cube
-The cube is a N<sub>x</sub> &times; N<sub>y</sub> &times; N<sub>z</sub> -matrix (_N<sub>x,y,z</sub> = number of voxels in x-,y-,z-direction_) containing the water equivalent thickness of each voxel. We already translate HU to water equivalent thickness according to a look up table upon patient data import.
+The cube is a N<sub>x</sub> &times; N<sub>y</sub> &times; N<sub>z</sub> -matrix (_N<sub>x,y,z</sub> = number of voxels in x-,y-,z-direction_) containing the water equivalent thickness of each voxel. We already translate HU to water equivalent electron density according to a look up table upon patient data import.
 
 
 <a name="resolution"/>
