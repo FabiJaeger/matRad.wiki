@@ -38,7 +38,7 @@ The Radiation mode can be set in line 50 in the [screenshot](#parametersScreensh
 The other parameters set in this section are generated automatically and should not be changed.
 
 <a name="parametersScreenshot" />
-Screenshot of the parameters section:
+_Screenshot of the parameters section_
 [[/images/parametersScreenshot.png]]
 
 <a name="step3" />
