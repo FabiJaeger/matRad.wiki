@@ -67,6 +67,19 @@ Now you can execute the first section. You should see the variables _cst, ct_ an
 
 [[/images/parametersLoadedScreenshot.png | width = 300px]]
 
+<a name="initVis" />
+**2. initial visualization**
+
+After the patient data is loaded you can execute the second Section to open the GUI:
+
+[[/images/executeGUIScreenshot.png]]
+
+In the GUI you can view the patient CT, change the the plan parameters and adjust the optimization parameters.
+
+[[/images/initialGUIScreenshot.png]] 
+ 
+The usage of the GUI is explained to more detail in the [matRadGUI tutorial](How to execute matRadGUI). Here we will focus on the "manual" execution of the matRad script. To "manually" change the optimization parameters you can adjust the _cst_-cell (see [cst-cell documentation](https://github.com/e0404/matRad/wiki/The-cst-cell) for more information).
+
 <a name="STF" />
 **2. generate steering file**
 
