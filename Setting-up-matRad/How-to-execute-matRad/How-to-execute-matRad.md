@@ -35,7 +35,7 @@ The lines 45-46 in the [screenshot](#parametersScreenshot) are used to set the g
 
 <a name="radMode" />
 **Selecting radiation mode**
-The Radiation mode can be set in line 50 in the [screenshot](#parametersScreenshot). You can choose between photons, protons and carbon. If you decide to use protons or carbon, it is possible to set the lateral spot spacing (line 44). You can als chose between a physical optimization (_'none'_), an optimization of the biological effect (_'effect'_) or an optimization of the RBE-weighted dose (_'RBExD'_) by adjusting the parameter _pln.bioOptimization_ in line 51.
+The Radiation mode can be set in line 50 in the [screenshot](#parametersScreenshot). You can choose between photons, protons and carbon. If you decide to use protons or carbon, it is possible to set the lateral spot spacing (line 44). When using carbon you can also choose between a physical optimization (_'none'_), an optimization of the biological effect (_'effect'_) or an optimization of the RBE-weighted dose (_'RBExD'_) by adjusting the parameter _pln.bioOptimization_ in line 51.
 
 The desired number of fractions can be set in line 52 in the [screenshot](#parametersScreenshot).
 
@@ -74,9 +74,9 @@ After the patient data is loaded you can execute the second Section to open the 
 
 [[/images/executeGUIScreenshot.png]]
 
-In the GUI you can view the patient CT, change the the plan parameters and adjust the optimization parameters.
+In the GUI you can view the patient CT, change the plan parameters and adjust the optimization parameters.
 
-[[/images/initialGUIScreenshot.png]] 
+[[/images/initialGUIScreenshot.png | width = 650px]] 
  
 The usage of the GUI is explained to more detail in the [matRadGUI tutorial](How to execute matRadGUI). Here we will focus on the "manual" execution of the matRad script. To "manually" change the optimization parameters you can adjust the _cst_-cell (see [cst-cell documentation](https://github.com/e0404/matRad/wiki/The-cst-cell) for more information).
 
@@ -122,14 +122,30 @@ For photon IMRT the application of a multileaf collimator is necessary. By seque
 
 When the sequencing is finished, the [result-struct](https://github.com/e0404/matRad/wiki/The-result-struct) is updated.
 
+<a name="resultVis" />
+**7. visualization of the resulting treatment plan**
+
+Now you can visualize the resulting treatment plan using the GUI:
+
+[[/images/doseVisGUIScreenshot.png]]
+
+In the GUI you can see the resulting dose distribution for the calculated treatment plan. You can choose which plane and slice should be displayed. You can also display a dose profile plot by changing the plot type from _intensity_ to _profile_.  
+If you have chosen a biological optimization, then you have several parameters you can choose to be displayed (e.g. RBE-weighted dose, biological effect, &#945; or &#946; values). 
+
+[[/images/visGUIScreenshot.png | width = 650px]]
+
 <a name="DVH" />
-**7. calculate DVH**
+**8. calculate DVH**
 
 In this section the Dose-Volume-Histograms are calculated and visualized.
 
 [[/images/DVHScreenshot.png]]
 
 [[/images/DVHVisScreenshot.png | width = 650px]]
+
+In the Command Window you will see the mean, maximum and minimum dose for every VOI.
+
+[[/images/DVHOutputScreenshot.png]]
 
 <a name="step4" />
 ## Step 4: Import additional patient data
