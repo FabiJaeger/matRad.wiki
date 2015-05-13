@@ -50,21 +50,22 @@ _Screenshot of the parameters section_
 The matRad.m script can now be executed step by step:
 
 1. [load settings](#Settings)
-2. [generate steering file](#STF)
-3. [dose calculation](#doseCalc)
-4. [dose visualization](#doseVis)
+2. [initial visualization](#initVis)
+3. [generate steering file](#STF)
+4. [dose calculation](#doseCalc)
 5. [inverse planning for IMRT](#invPlanning)
 6. [sequencing](#sequencing)
-7. [calculate DVH and conformity index](#DVH)
+7. [visualization of the resulting treatment plan](#resultVis)
+8. [calculate DVH](#DVH)
 
 To evaluate a single section you have to "activate" it (left mouse-click inside section) and then use "ctrl + enter" or use right mouse-click -> Evaluate Current Section.
 
 <a name="Settings" />
 **1. load settings**
 
-Now you can execute the first section. You should get a visualization of the planning-CT.
+Now you can execute the first section. You should see the variables _cst, ct_ and _pln_ in your Worspace.
 
-[[/images/visPatScreenshot.png | width = 650px]]
+[[/images/parametersLoadedScreenshot.png | width = 300px]]
 
 <a name="STF" />
 **2. generate steering file**
