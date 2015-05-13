@@ -76,7 +76,7 @@ After the patient data is loaded you can execute the second Section to open the 
 
 In the GUI you can view the patient CT, change the the plan parameters and adjust the optimization parameters.
 
-[[/images/initialGUIScreenshot.png]] 
+[[/images/visGUIScreenshot.png]] 
  
 The usage of the GUI is explained to more detail in the [matRadGUI tutorial](How to execute matRadGUI). Here we will focus on the "manual" execution of the matRad script. To "manually" change the optimization parameters you can adjust the _cst_-cell (see [cst-cell documentation](https://github.com/e0404/matRad/wiki/The-cst-cell) for more information).
 
