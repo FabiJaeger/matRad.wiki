@@ -76,12 +76,12 @@ After the patient data is loaded you can execute the second Section to open the 
 
 In the GUI you can view the patient CT, change the the plan parameters and adjust the optimization parameters.
 
-[[/images/visGUIScreenshot.png]] 
+[[/images/initialGUIScreenshot.png]] 
  
 The usage of the GUI is explained to more detail in the [matRadGUI tutorial](How to execute matRadGUI). Here we will focus on the "manual" execution of the matRad script. To "manually" change the optimization parameters you can adjust the _cst_-cell (see [cst-cell documentation](https://github.com/e0404/matRad/wiki/The-cst-cell) for more information).
 
 <a name="STF" />
-**2. generate steering file**
+**3. generate steering file**
 
 In this section the steering file (stf) is created and the matRad steering information is stored as a struct.
 
@@ -92,9 +92,9 @@ The Command Window should show you the progress
 [[/images/calcSTFScreenshot.png]]
 
 <a name="doseCalc" />
-**3. dose calculation**
+**4. dose calculation**
 
-In this section the dose influence matrix for the defined beam angles is calculated.
+In this section the dose influence matrix ([_dij-struct_](https://github.com/e0404/matRad/wiki/The-dij-struct)) for the defined beam angles is calculated.
 
 [[/images/doseCalcScreenshot.png]]
 
@@ -105,7 +105,7 @@ Again the progress should be shown in the Command Window.
 <a name="invPlanning" />
 **5. Fluence optimization**
 
-In this section the fluence is optimized to find the bixel  (photons) or spot (protons/carbon) weights minimizing the objective function.
+In this section the fluence is optimized to find the bixel  (_photons_) or spot (_protons/carbon_) weights minimizing the objective function.
 
 [[/images/invPlanningScreenshot.png]]
 
@@ -113,20 +113,14 @@ During this process, the current objective function value is displayed:
 
 [[/images/invPlanningProgScreenshot.png]]
 
-Once the objective function is minimized, the dose distribution, using the optimized beam weights, is calculated and visualized:
-
-[[/images/invPlanningVisScreenshot.png | width = 650px]]
-
 <a name="sequencing" />
 **6. sequencing**
 
-For photon IMRT the application of a multileaf collimator is necessary. By sequencing the applicable dose distribution can be simulated. The third input of _matRad_xiaLeafSequencing(wOpt,stf,**7**,0)_ is the number of stratification levels. You can adjust this number to use the number of levels you want.
+For photon IMRT the application of a multileaf collimator is necessary. By sequencing the applicable dose distribution can be simulated. The third input of _matRad_engelLeafSequencing(wOpt,stf,**7**,0)_ is the number of stratification levels. You can adjust this number to use the number of levels you want.
 
 [[/images/sequencingScreenshot.png]]
 
-Once the sequencing is finished, the new dose distribution is calculated and visualized:
-
-[[/images/sequencingVisScreenshot.png | width = 650px]]
+When the sequencing is finished, the [result-struct](https://github.com/e0404/matRad/wiki/The-result-struct) is updated.
 
 <a name="DVH" />
 **7. calculate DVH**
