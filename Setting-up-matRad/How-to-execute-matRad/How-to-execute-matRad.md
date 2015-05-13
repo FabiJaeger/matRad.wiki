@@ -1,4 +1,3 @@
-_(There has been an update to matRad, the changes are not yet worked into this guide)_  
 To execute the matRad script using MATLAB you need to:
 
 1. [Open matRad folder in MATLAB](#step1)
