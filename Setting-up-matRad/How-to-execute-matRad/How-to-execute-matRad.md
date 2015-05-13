@@ -6,6 +6,8 @@ To execute the matRad script using MATLAB you need to:
 3. [Execute inverse planning](#step3)
 4. [Import additional patient data](#step4)
 
+If you prefer to only use the GUI to execute matRad, check out the [matRadGUI tutorial](How to execute matRadGUI).
+
 <a name="step1" />
 ## Step 1: Open matRad folder in MATLAB
 
@@ -25,7 +27,7 @@ In the first section the patient specific parameters have to be set ([see image 
 
 <a name="patientSelection" />
 **Selecting a patient**
-The lines 35-38 in the [screenshot](#parametersScreenshot) show the patient data sets available by default. Un-comment the data set you wish to use. The dose parameters for the different Volumes (min. dose, max. dose, penalties) are set within the patient data set (cst). If you wish you can adjust these parameters before executing matRad.
+The lines 35-39 in the [screenshot](#parametersScreenshot) show the patient data sets available by default. Un-comment the data set you wish to use. The dose parameters for the different Volumes (min. dose, max. dose, penalties) are set within the patient data set (cst). If you wish you can adjust these parameters before executing matRad.
 
 <a name="angles" />
 **Selecting beam angles**
@@ -33,7 +35,9 @@ The lines 45-46 in the [screenshot](#parametersScreenshot) are used to set the g
 
 <a name="radMode" />
 **Selecting radiation mode**
-The Radiation mode can be set in line 50 in the [screenshot](#parametersScreenshot). You can choose between photons, protons and carbon. If you decide to use protons or carbon, it is possible to set the lateral spot spacing.
+The Radiation mode can be set in line 50 in the [screenshot](#parametersScreenshot). You can choose between photons, protons and carbon. If you decide to use protons or carbon, it is possible to set the lateral spot spacing (line 44). You can als chose between a physical optimization (_'none'_), an optimization of the biological effect (_'effect'_) or an optimization of the RBE-weighted dose (_'RBExD'_) by adjusting the parameter _pln.bioOptimization_ in line 51.
+
+The desired number of fractions can be set in line 52 in the [screenshot](#parametersScreenshot).
 
 The other parameters set in this section are generated automatically and should not be changed.
 
@@ -46,21 +50,22 @@ _Screenshot of the parameters section_
 The matRad.m script can now be executed step by step:
 
 1. [load settings](#Settings)
-2. [generate steering file](#STF)
-3. [dose calculation](#doseCalc)
-4. [dose visualization](#doseVis)
+2. [initial visualization](#initVis)
+3. [generate steering file](#STF)
+4. [dose calculation](#doseCalc)
 5. [inverse planning for IMRT](#invPlanning)
 6. [sequencing](#sequencing)
-7. [calculate DVH and conformity index](#DVH)
+7. [visualization of the resulting treatment plan](#resultVis)
+8. [calculate DVH](#DVH)
 
 To evaluate a single section you have to "activate" it (left mouse-click inside section) and then use "ctrl + enter" or use right mouse-click -> Evaluate Current Section.
 
 <a name="Settings" />
 **1. load settings**
 
-Now you can execute the first section. You should get a visualization of the planning-CT.
+Now you can execute the first section. You should see the variables _cst, ct_ and _pln_ in your Worspace.
 
-[[/images/visPatScreenshot.png | width = 650px]]
+[[/images/parametersLoadedScreenshot.png | width = 300px]]
 
 <a name="STF" />
 **2. generate steering file**
