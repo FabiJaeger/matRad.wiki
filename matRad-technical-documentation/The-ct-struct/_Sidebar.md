@@ -1,31 +1,30 @@
-﻿[**Home**](Home)>[**Technical Documentation**](matRad-technical-documentation)
+﻿[**Home**](Home)>[**Technical Documentation**](matRad-technical-documentation)>[**CT-data (ct-struct)**](The-ct\-struct)
 
 - [About matRad](about-matRad)
 - [Setting up matRad](Setting up matRad)
-- [Technical Documentation](matRad-technical-documentation)  
-	- **Sections:**
-		- [Patient parameters](Patient-parameters)
-		- [Generating steering file](Generating-a-steering-file)
-		- [Calculating dose-influence matrix (Dij)](Calculating-the-dose-influence-matrix)
-		- [Inverse planning](Inverse-planning)
-		- [Sequencing](Sequencing)
-		- [Dose visualization](Visualizing-the-dose-distribution)
-		- [DVH and conformity index](DVH-and-conformity-index)
+- [**Technical Documentation**](matRad-technical-documentation)	
+	- [Set treatment plan parameters](Set-treatment-plan-parameters)
+	- [Dose influence matrix calculation](Dose influence-matrix-calculation)
+	- [Fluence optimization](Fluence-optimization)
+	- [Visualization](Visualization)		
+	- [Additional information:](#addInfo)
+		- [Scientific publications covering matRad](matRad-publications)
+		- [matRad coordinate system](The-matRad-coordinate-system)
 		- [List of all matRad functions](List-of-all-matRad-functions)
-  	- **Variables:**
-		- [CT-data (ct-struct)](The-ct\-struct)
+  	- [Variables:](#variables)
+		- [Treatment plan information (pln-struct)](The-pln\-struct)
+		- [**CT-data (ct-struct)**](The-ct\-struct)
 			- [ct.cube](#cube)
 			- [ct.resulution](#resolution)
-		- [Constraints (cst-cell)](The-cst-cell)
+		- [Structure sets, inverse planning objectives, and other meta-information (cst-cell)](The-cst-cell)
 		- [Steering information (stf-struct)](The-stf-struct)
-		- [Particle base data (baseData-struct)](The-baseData-struct)
+		- [Dose influence data (dij-struct)](The-dij\-struct)
+		- [Resulting dose distribution(ResultGUI-struct)](The-result\-struct)
 
-
-**Useful resources**  
+**Useful resources**
 
 
 - [ [[https://rawgit.com/wiki/e0404/matRad/images/matrad_blank.svg | height = 12px]]-website][1]
 - [[FAQ]] 
 
 [1]: https://e0404.github.io/matRad/
-

@@ -1,4 +1,4 @@
-﻿[**Home**](Home)>[**Technical Documentation**](matRad-technical-documentation)
+﻿[**Home**](Home)>[**Technical Documentation**](matRad-technical-documentation)>[**Set treatment plan parameters**](Set-treatment-plan-parameters)
 
 - [About matRad](about-matRad)
 - [Setting up matRad](Setting up matRad)
@@ -8,6 +8,7 @@
 	- [Fluence optimization](Fluence-optimization)
 	- [Visualization](Visualization)		
 	- [Additional information:](#addInfo)
+		- [Scientific publications covering matRad](matRad-publications)
 		- [matRad coordinate system](The-matRad-coordinate-system)
 		- [List of all matRad functions](List-of-all-matRad-functions)
   	- [Variables:](#variables)
