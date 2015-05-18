@@ -14,12 +14,12 @@ For more detailed information about the different features of the GUI you can ta
 To use matRad you need to open the matRad folder in MATLAB.
 Open MATLAB and navigate to the location of the files, if you have cloned the repository it is most likely located in your local Github folder (e.g._"C:\Users\username\Documents\GitHub\matRad"_).
 
-Inside the matRad folder there are several MATLAB-functions used to run matRad, named "matRad_*.m, and *.mat files containing base data and exemplary patient data sets.
+Inside the matRad folder there are several MATLAB-functions used to run matRad, named "_matRad__ _*.m_", and *.mat files containing base data and exemplary patient data sets.
 The function to run the matRad GUI is called "_matRadGUI.m_".
 
 <a name="step2" /a>
 ## Start the matRad GUI
-To start the GUI select _matRadGUI.m_ from your current folder and run it (_right click -> run_ or _F9_) or simply type "_matRadGUI_" in your command window.  
+To start the GUI select _matRadGUI.m_ from your current folder and run it (_right-click &#8594; run_ or _F9_) or simply type "_matRadGUI_" in your command window.  
 Now the empty GUI should be opened:
 
 [[/images/GUI-Guide_emptyGUIScreenshot.png | width=650px]]
