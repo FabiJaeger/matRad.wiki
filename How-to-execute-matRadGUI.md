@@ -5,7 +5,8 @@ To execute the matRad GUI using MATLAB you need to:
 3. [Execute treatment planning](#step3)
 4. [Visualize resulting treatment plan](#step4)
 
-If you prefer to use the _matRad.m_ script to execute matRad, check out the [matRad script tutorial](How-to-execute-matRad).
+If you prefer to use the _matRad.m_ script to execute matRad, check out the [matRad script tutorial](How-to-execute-matRad).  
+For more detailed information about the different features of the GUI you can take a look at the [matRad GUI overview.](The-matRad-GUI)
 
 <a name="step1" /a>
 ## Open matRad folder in MATLAB
@@ -37,6 +38,7 @@ If the GUI is not empty, then there is a patient already loaded in your workspac
 [[/images/GUI-Guide_planParametersGUIScreenshot.png]]
 
 ### Set optimization parameters
+[[/images/GUI-Guide_optimizationParametersGUIScreenshot.png]]
 
 ### Calculate Dose influence matrix
 [[/images/GUI-Guide_workflowGUIScreenshot.png]]
