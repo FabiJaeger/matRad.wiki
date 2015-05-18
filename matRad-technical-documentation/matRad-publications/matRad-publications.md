@@ -3,10 +3,14 @@ Thomas,
 could you please put links to Eduardo's paper and presentations covering matRad inculding appropriate citations here?
 
 ## Papers
+The following Paper was submitted to the [2015 world congress on medical physics & biomedical engineering](http://wc2015.org/) by Eduardo Cisternas Jimenéz:
 
+[matRad – a multi-modality open source 3D treatment planning toolkit](https://github.com/e0404/matRad/wiki/documents/matRad_Full_Paper_Eduardo.pdf) 
 
 ## Presentations
+Eduardo Cisternas Jimenéz also held a talk on the subject as part of a DKFZ-internal Seminar:
 
+[Presentation: matRad – a multi-modality open source 3D treatment planning toolkit](https://github.com/e0404/matRad/wiki/documents/Presentation_Eduardo_Cisternas_Jiménez.pdf) 
 
 ## Citing matRad
 
