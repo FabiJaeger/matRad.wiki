@@ -3,7 +3,7 @@ Goal of the fluence optimization is to find a set of bixel/spot weights which fi
 * square underdosing 
 * square overdosing
 * square deviation
-* mean
+* mean dose
 * equivalent uniform dose
 
 Please note that multiple constraints can be assigned to a structure set, whereat the importance of each constraint can be regulated by a penalty.   
