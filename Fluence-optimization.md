@@ -1,0 +1,1 @@
+Goal of the fluence optimization is to find a set of bixel/spot weights which fit best to prescribed treatment plan constraints and criteria.
