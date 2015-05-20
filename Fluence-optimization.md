@@ -1,4 +1,4 @@
-Goal of the fluence optimization is to find a set of bixel/spot weights which fit best to prescribed treatment plan constraints and criteria. In other words - delivering the prescribed dose to the target and sparing healthy tissue as much as possible. Obviously, constraints and criteria have to be determined before a optimization is carried out as they represent the input. For now, matRad offers 5 different treatment plan constraints:
+Goal of the fluence optimization is to find a set of bixel/spot weights which fit best to the prescribed treatment plan constraints and criteria. This can be seen as delivering the prescribed dose to the target and sparing healthy tissue as much as possible. Obviously, constraints and criteria have to be determined before a optimization is carried out as they represent the input of the optimization algorithm. For now, matRad offers 5 different treatment plan constraints:
 
 * square underdosing 
 * square overdosing
