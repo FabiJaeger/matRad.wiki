@@ -40,7 +40,8 @@ On the right side of the GUI you should see the patient-CT with the defined VOIs
 [[/images/GUI-Guide_loadedGUIScreenshot.png | width=650px]]
 
 ### Set plan parameters
-Now you can start to adjust the plan parameters:  
+Now you can start to adjust the plan parameters: 
+ 
 | 	|
 |---	|
 | The SAD and bixel width can be adjusted but should already be set to reasonable values.  |
