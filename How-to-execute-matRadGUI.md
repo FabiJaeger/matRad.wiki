@@ -51,26 +51,28 @@ Now you can start to adjust the plan parameters:
 [[/images/GUI-Guide_planParametersGUIScreenshot.png]]
 
 ### Set optimization parameters
-The optimization parameters are used to influence the outcome of the fluence optimization. Here you can set the parameters of the VOIs (e.g. min/max dose, penalty, overlap priority,etc). For more information take a look at the [cst-cell documentation.](The-cst-cell). Using the '**+**' and '**-**' buttons you can add and remove VOIs. When you are finished with your adjustments you can save them using the **Save**-button.  
+The optimization parameters are used to influence the outcome of the fluence optimization. Here you can set the parameters of the VOIs (e.g. min/max dose, penalty, overlap priority,etc). For more information take a look at the [cst-cell documentation.](The-cst-cell). Using the '**+**' and '**-**' buttons you can add and remove VOIs. When you are finished with your adjustments you can save them to the _cst-cell_ using the **Save**-button.  
 _Note: Changing the VOI Type from OAR to target will lead to additional dose spots that need to be considered for the dose-influence-matrix. As a result these changes have to be done before the Dij-calculation._  
 [[/images/GUI-Guide_optimizationParametersGUIScreenshot.png]]  
 You can also adjust the Maximum number of iterations and the convergence precision to increase the speed or improve the result of the fluence optimization.
 
 ### Calculate Dose influence matrix
-[[/images/GUI-Guide_workflowGUIScreenshot.png]]
-
-[[/images/GUI-Guide_dijProgressBarScreenshot.png]]
-
+To start the calculation of the dose-influence-matrix you simply need to click the **Calculate DIJ**-button in the workflow:  
+[[/images/GUI-Guide_workflowGUIScreenshot.png]]  
+You should see a window pop up, showing a progress bar of the calculation:  
+[[/images/GUI-Guide_dijProgressBarScreenshot.png]]  
+In addition the progress is displayed in the Command Window:
 [[/images/GUI-Guide_dijOutputScreenshot.png]]
 
 ### Execute fluence optimization
+Once the dose calculation is completed you can start the fluence optimization by clicking the **Optimize**-button in the workflow section. The iterations of the optimization are displayed in the Command Window:  
 [[/images/GUI-Guide_fluenceOptOutputScreenshot.png]]
 
 <a name="step3" /a>
 ## Visualize resulting treatment plan
-
+Once the fluence optimization has converged the resulting dose distribution will be displayed in the GUI. Here you can adjust the visualization parameters to display different slices/planes, use diffferent plot types, etc...  
 [[/images/GUI-Guide_optimizedGUIScreenshot.png | width=650px]]
-
+To calculate a DVH of all VOIs you can use the **Show DVH**-button in the Visualization Parameter section. The mean/max/min dose for each VOI will be printed to the Command Window:  
 [[/images/GUI-Guide_DVHOutputScreenshot.png]]
-
+The DVH will be displayed in a new Figure:  
 [[/images/GUI-Guide_DVHScreenshot.png]]
