@@ -30,15 +30,31 @@ If the GUI is not empty, then there is a patient already loaded in your workspac
 ## Execute treatment planning
 
 ### Load patient data
-[[/images/GUI-Guide_loadDataGUIScreenshot.png]]
+First you need to load the patient data. To do this click the **Load Data**-Button in the **Workflow**-section.  
+The following window should open:  
+[[/images/GUI-Guide_loadDataGUIScreenshot.png]]  
 
+Here you can select which patient file (*.mat) you want to load. Upon opening the *.mat file the patient data is loaded into the GUI:  
+On the right side of the GUI you should see the patient-CT with the defined VOIs. On the left side the optimization parameter table should now be filled.  
 [[/images/GUI-Guide_loadedGUIScreenshot.png | width=650px]]
 
 ### Set plan parameters
+Now you can start to adjust the plan parameters:  
+
+| 	|
+|---	|
+| The SAD and bixel width can be adjusted but should already be set to reasonable values.  |
+| To set the beam directions you have to select the according gantry and couch angles.  |
+| For the radiation mode you can choose photons, protons or carbon. |
+| If you set carbon as radiation mode you can activate the biological optimization. You can choose between an effect based optimization (_effect_) or the optimization of the RBE-weighted dose (_RBExD_). |  
+
 [[/images/GUI-Guide_planParametersGUIScreenshot.png]]
 
 ### Set optimization parameters
-[[/images/GUI-Guide_optimizationParametersGUIScreenshot.png]]
+The optimization parameters are used to influence the outcome of the fluence optimization. Here you can set the parameters of the VOIs (e.g. min/max dose, penalty, overlap priority,etc). For more information take a look at the [cst-cell documentation.](The-cst-cell). Using the '**+**' and '**-**' buttons you can add and remove VOIs. When you are finished with your adjustments you can save them using the **Save**-button.  
+_Note: Changing the VOI Type from OAR to target will lead to additional dose spots that need to be considered for the dose-influence-matrix. As a result these changes have to be done before the Dij-calculation._  
+[[/images/GUI-Guide_optimizationParametersGUIScreenshot.png]]  
+You can also adjust the Maximum number of iterations and the convergence precision to increase the speed or improve the result of the fluence optimization.
 
 ### Calculate Dose influence matrix
 [[/images/GUI-Guide_workflowGUIScreenshot.png]]
