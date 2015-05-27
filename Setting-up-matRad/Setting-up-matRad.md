@@ -6,7 +6,7 @@ To get matRad runing you need to
 
     afterwards you have two opens to run matRad
 
-2. [Use the matRad GUI](The-matRad-GUI) or [Execute the matRad script](How-to-execute-matRad)
+2. [Use the matRad GUI](How-to-execute-matRadGUI) or [Execute the matRad script](How-to-execute-matRad)
 
 
 An overview of the functions of the matRad GUI can be found [here](The-matRad-GUI).
