@@ -23,8 +23,9 @@ The Workflow is initially used to load the patient data. After the adjustment of
 
 <a name="planParameters" /a>
 # Adjustment of the plan parameters
-In this section the plan parameters are adjusted before calculating the dose-influence-matrix.
+In this section the plan parameters are adjusted before calculating the dose-influence-matrix.  
 To be written...
+
 [[/images/GUI-Guide_planParametersGUIScreenshot.png ]]
 
 <a name="optParameters" /a>
