@@ -51,7 +51,7 @@ Now you can start to adjust the plan parameters:
 [[/images/GUI-Guide_planParametersGUIScreenshot.png]]
 
 ### Set optimization parameters
-The optimization parameters are used to influence the outcome of the fluence optimization. Here you can set the parameters of the VOIs (e.g. min/max dose, penalty, overlap priority,etc). For more information take a look at the [cst-cell documentation.](The-cst-cell). Using the '**+**' and '**-**' buttons you can add and remove VOIs. When you are finished with your adjustments you can save them to the _cst-cell_ using the **Save**-button.  
+The optimization parameters are used to influence the outcome of the fluence optimization. Here you can set the parameters of the VOIs (e.g. min/max dose, penalty, overlap priority,etc). For more information take a look at the [cst-cell documentation](The-cst-cell). Using the '**+**' and '**-**' buttons you can add and remove VOIs. When you are finished with your adjustments you can save them to the _cst-cell_ using the **Save**-button.  
 _Note: Changing the VOI Type from OAR to target will lead to additional dose spots that need to be considered for the dose-influence-matrix. As a result these changes have to be done before the Dij-calculation._  
 [[/images/GUI-Guide_optimizationParametersGUIScreenshot.png]]  
 You can also adjust the Maximum number of iterations and the convergence precision to increase the speed or improve the result of the fluence optimization.
