@@ -1,6 +1,6 @@
 Before you can start with dose calculation and inverse planning in matRad you need to set a couple of general treatment plan parameters.
 
-Within th matRad script, this correponds to the first cell. Within the GUI, these settings can be adjuted interactively.
+Within the matRad script, this corresponds to the first cell. Within the GUI, these settings can be adjusted interactively.
 
 _Screenshot of the parameters section_
 [[/images/parametersScreenshot.png]]
