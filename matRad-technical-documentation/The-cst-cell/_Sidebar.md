@@ -14,7 +14,7 @@
   	- [**Variables:**](#variables)
 		- [Treatment plan information (pln-struct)](The-pln\-struct)
 		- [CT-data (ct-struct)](The-ct\-struct)
-		- [Structure sets, inverse planning objectives, and other meta-information (cst-cell)](The-cst-cell)
+		- [**Structure sets, inverse planning objectives, and other meta-information (cst-cell)**](The-cst-cell)
 			- [VOI index](#VolInd)
 			- [VOI name](#VolName)
 			- [VOI type](#VolType)
