@@ -73,7 +73,8 @@ In addition the progress is displayed in the Command Window:
 [[/images/GUI-Guide_dijOutputScreenshot.png]]
 
 ### Execute fluence optimization
-Once the dose calculation is completed you can start the fluence optimization by clicking the **Optimize**-button in the workflow section. The iterations of the optimization are displayed in the Command Window:  
+Once the dose calculation is completed you can start the fluence optimization by clicking the **Optimize**-button in the workflow section. The iterations of the optimization are displayed in the Command Window:
+ 
 [[/images/GUI-Guide_fluenceOptOutputScreenshot.png]]
 
 <a name="step3" /a>
