@@ -1,8 +1,8 @@
 %0 
 %0 Journal Article
-%A E. Cisternas, A. Mairani, P.Ziegenhein O. Jäkel M.Bangert
+%A E. Cisternas, A. Mairani, P.Ziegenhein O. J\"a,kel M.Bangert
 %D 2015
-%T matRad – a multi-modality open source 3D treatment planning toolkit
+%T matRad - a multi-modality open source 3D treatment planning toolkit
 %E 
 %B 
 %C 
