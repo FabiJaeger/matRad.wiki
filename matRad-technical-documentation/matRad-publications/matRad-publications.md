@@ -19,3 +19,9 @@ For references in scientific publications please use the following citation
 [please put bibtex and additional formats here of Eduardo's WC paper]
 
 [matRad - Cisternas2015 (.bib)](https://github.com/e0404/matRad/wiki/documents/Cisternas2015.bib)
+
+<p> 
+    <a href="https://github.com/e0404/matRad/wiki/documents/Cisternas2015.bib" download="alte_doku.zip">
+      matRad - Cisternas2015 (.bib)
+    </a>
+</p>
