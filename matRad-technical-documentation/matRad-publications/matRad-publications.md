@@ -23,4 +23,4 @@ For references in scientific publications please use the following citation
 [matRad - Cisternas2015 (Endnote-.txt)](https://github.com/e0404/matRad/wiki/documents/Cisternas2015.txt)  
 [matRad - Cisternas2015 (html)](https://github.com/e0404/matRad/wiki/documents/Cisternas2015.html) 
 
-<a href="https://github.com/e0404/matRad/wiki/documents/Cisternas2015.bib" download=Cisternas2015.bib">matRad - Cisternas2015 (bibtex-.bib)</a>
+<a href="https://github.com/e0404/matRad/wiki/Cisternas2015.html">matRad - Cisternas2015 (html)</a>
