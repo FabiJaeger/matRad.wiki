@@ -5,9 +5,12 @@ where the x-axis points towards the left patient-side, the y-axis towards the po
 [[/images/CoordinateSystem/LPS2.png]]
 
 ## Gantry and couch rotation
-
+The rotation of the gantry (&#934;) and the couch (&#952;) are defined in the following way:
+simple gantry rotation:
 [[/images/CoordinateSystem/RotatingGantry.gif]]
 
+simple couch rotation:
 [[/images/CoordinateSystem/RotatingCouch.gif]]
 
+simultaneous couch and gantry rotation: 
 [[/images/CoordinateSystem/RotatingCouch+Gantry.gif]]
