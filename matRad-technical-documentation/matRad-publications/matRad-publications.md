@@ -17,3 +17,5 @@ Eduardo Cisternas Jimenéz also held a talk on the subject as part of a DKFZ-int
 For references in scientific publications please use the following citation
 
 [please put bibtex and additional formats here of Eduardo's WC paper]
+
+[matRad - Cisternas2015 (.bib)](https://github.com/e0404/matRad/wiki/documents/Cisternas2015.bib)
