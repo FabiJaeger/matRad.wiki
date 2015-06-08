@@ -25,11 +25,3 @@ For references in scientific publications please use the following citation
       matRad - Cisternas2015 (.bib)
     </a>
 </p>
-
-<h1>Ein Download-Link-Verweis</h1> 
-<figure> 
-    <a href="http://wiki.selfhtml.org/images/3/31/Hund.gif" download>
-        <img src="http://wiki.selfhtml.org/images/3/31/Hund.gif" alt="Hund.">
-    </a> 
-    <figcaption>Klicken Sie zum Download (Größe: 2,21 KB (2.268 Byte))</figcaption>
-</figure> 
