@@ -1,4 +1,5 @@
 ## LPS coordinates
+matRad uses the LPS (Left, Posterior, Superior) coordinate system. 
 [[/images/CoordinateSystem/LPS2.png]]
 
 ## Gantry and couch rotation
