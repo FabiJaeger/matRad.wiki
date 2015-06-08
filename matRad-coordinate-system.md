@@ -1,4 +1,5 @@
 ## LPS coordinates
+[[/images/CoordinateSystem/LPS2.png]]
 
 ## Gantry and couch rotation
 
