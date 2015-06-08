@@ -33,8 +33,3 @@ For references in scientific publications please use the following citation
     </a> 
     <figcaption>Klicken Sie zum Download (Größe: 2,21 KB (2.268 Byte))</figcaption>
 </figure> 
-<p> 
-    <a href="http://ng76.de/selfhtml/download/selfhtml812.zip" download="alte_doku.zip">
-      SELFHTML 8.1.2 als ZIP-Datei
-    </a> (Größe: 8.04 MB)
-</p>
