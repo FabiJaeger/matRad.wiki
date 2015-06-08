@@ -1,7 +1,3 @@
-Thomas,
-
-could you please put links to Eduardo's paper and presentations covering matRad inculding appropriate citations here?
-
 ## Papers
 The following Paper was submitted to the [2015 world congress on medical physics & biomedical engineering](http://wc2015.org/) by Eduardo Cisternas Jimenéz:
 
@@ -15,8 +11,6 @@ Eduardo Cisternas Jimenéz also held a talk on the subject as part of a DKFZ-int
 ## Citing matRad
 
 For references in scientific publications please use the following citation
-
-[please put bibtex and additional formats here of Eduardo's WC paper]
 
 [matRad - Cisternas2015 (bibtex - .bib)](https://github.com/e0404/matRad/wiki/documents/Cisternas2015.bib)  
 [matRad - Cisternas2015 (RIS - .ris)](https://github.com/e0404/matRad/wiki/documents/Cisternas2015.ris)  
