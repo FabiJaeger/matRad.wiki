@@ -1,5 +1,5 @@
 %0 
-%0 Journal Article
+%0 Conference Proceedings
 %A E. Cisternas, A. Mairani, P.Ziegenhein O. J\"a,kel M.Bangert
 %D 2015
 %T matRad - a multi-modality open source 3D treatment planning toolkit
@@ -29,7 +29,7 @@
 
 
 %2 
-%3 article
+%3 inproceedings
 %4 
 %# 
 %$ 
