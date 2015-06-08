@@ -20,3 +20,6 @@ For references in scientific publications please use the following citation
 
 [matRad - Cisternas2015 (.ris)](https://github.com/e0404/matRad/wiki/documents/Cisternas2015.ris)  
 [matRad - Cisternas2015 (.bib)](https://github.com/e0404/matRad/wiki/documents/Cisternas2015.bib)
+<p>
+<a href="https://github.com/e0404/matRad/wiki/documents/Cisternas2015.bib" download>Download link</a>
+</p>
