@@ -40,7 +40,7 @@ The dose delivered to a certain voxel _i_ from bixel _j_ is stored as dose influ
 <a name="photonBaseData" /a>
 ###Base data
 
-The necessary measured base data, namely the kernel functions as described by [Bortfeld et al. (1993) Medical Physics](http://scitation.aip.org/content/aapm/journal/medphys/20/2/10.1118/1.597070) are stored in [photonPencilBeamKernels.mat](https://github.com/e0404/matRad/blob/master/photonPencilBeamKernels.mat) as matlab piecewise polynomial.
+The necessary measured base data, namely the kernel functions as described by [Bortfeld et al. (1993) Medical Physics](http://scitation.aip.org/content/aapm/journal/medphys/20/2/10.1118/1.597070) are supplied for a 6MV linar and stored in [photonPencilBeamKernels.mat](https://github.com/e0404/matRad/blob/master/photonPencilBeamKernels_6MV.mat) as matlab piecewise polynomial.
 
 <a name="photonApprox" /a>
 ###Approximations
