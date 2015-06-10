@@ -23,7 +23,7 @@ matRad is constantly evolving. If you are looking for a special feature do not h
 ## Development team
 matRad development is driven by the research group [Optimization Algorithms](http://www.dkfz.de/radopt) within the [Division of Medical Physics in Radiation Oncology](http://www.dkfz.de/en/medphys) at the [German Cancer Research Center DKFZ](http://www.dkfz.de) in [Heidelberg](https://goo.gl/maps/BBo2E). Contributors at the German Cancer Research Center and beyond include
 * Mark Bangert ([DKFZ](http://www.dkfz.de))
-* Eduardo Cisternas ([DKFZ](http://www.dkfz.de))
+* Eduardo Cisternas ([Universidad Católica de Chile](http://fisicamedica.uc.cl/))
 * Hubert Gabrys ([DKFZ](http://www.dkfz.de))
 * Oliver Jäkel ([DKFZ](http://www.dkfz.de)/[HIT](http://www.klinikum.uni-heidelberg.de/Welcome.113005.0.html?&L=1)/[Heidelberg University Clinic](http://www.heidelberg-university-hospital.com/Radiation-Therapy.137.0.html))
 * Thomas Klinge ([DKFZ](http://www.dkfz.de))
