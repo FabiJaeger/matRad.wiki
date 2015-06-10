@@ -54,4 +54,7 @@ The optimization parameters regarding the volumes of interest (VOIs) are stored 
 
 <a name="visualization" /a>
 # Visualizing treatment plans
-To be written...
+After the optimization the treatment plan can be visualized within the GUI. Using the visualization parameters you can change the view:
+
+
+[ Screenshot!]
