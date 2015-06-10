@@ -39,7 +39,16 @@ In this section the plan parameters are adjusted before calculating the dose-inf
 
 <a name="optParameters" /a>
 # Adjustment of the optimization parameters
-To be written...
+The optimization parameters regarding the volumes of interest (VOIs) are stored in the variable _cst_. For more detailed information about the parameters stored in the cell please hava a look at the [documentation of the cst-cell array](The-cst-cell). Using the GUI you can adjust the settings and save them into _cst_ by clicking the _save_-button. To add or delete volumes you can use the '+' and '-' buttons.
+
+| Field  	| Description  	|
+|---	|---	|
+| VOI  	| Via a drop-down menu you can select a VOI by clicking it's name.  	|
+| VOI Type  	| You can specify whether the VOI is an organ at risk (OAR) or a target volume 	|
+| Overlap  	| This value defines how overlapping structures are handled. The value 1 corresponds to the highest priority. If structures with the same priority overlap the overlapping voxels will be considered twice during the optimization.|
+| Objective Function  	| This field allows you to specify how the VOI will be considerd during the optimization. You can choose between _square underdosing_, s_quare overdosing_, _square deviation_, _mean_ or _EUD_. You can find more detailed information about this in the section 'Dose objectives' of the page: [The cst cell](The-cst-cell)  	|
+| Penalty  	| For the objective function value a weighted sum is calculated. The penalty value corresponds to the weighting factor for this VOI with respect to the defined objective function. By adjusting this value you can define TO BE CONTINUED|
+| Parameters  	|   	|
 
 [[/images/GUI-Guide_optimizationParametersGUIScreenshot.png ]]
 
