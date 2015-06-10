@@ -23,7 +23,7 @@ matRad is constantly evolving. If you are looking for a special feature do not h
 ## Contact
 If you have any questions or wish to contribute to the development of matRad you can either write an email to matrad@dkfz.de, use the GitHub functionalities to file a new issue, or directly fork the matRad repository and send pull requests with your own custom developments. What are you waiting for?
 
-<a name="Development team" />
+<a name="DevelopmentTeam" />
 ## Development team
 matRad development is driven by the research group [Optimization Algorithms](http://www.dkfz.de/radopt) within the [Division of Medical Physics in Radiation Oncology](http://www.dkfz.de/en/medphys) at the [German Cancer Research Center DKFZ](http://www.dkfz.de) in [Heidelberg](https://goo.gl/maps/BBo2E). Contributors at the German Cancer Research Center and beyond include
 * Mark Bangert ([DKFZ](http://www.dkfz.de))
@@ -37,7 +37,7 @@ matRad development is driven by the research group [Optimization Algorithms](htt
 
 We are actively looking for beta testers that can provide external feedback on our code and developers that would like to take an active role in the future. Do not hesitate and get in touch.
 
-<a name="License and disclaimer" />
+<a name="LicenseAndDisclaimer" />
 ## License and disclaimer
 matRad is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
 
