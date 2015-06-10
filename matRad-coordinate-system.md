@@ -6,6 +6,10 @@ where the x-axis points towards the left patient-side, the y-axis towards the po
 
 ## Gantry and couch rotation
 The rotation of the gantry (&#934;) and the couch (&#952;) are defined in the following way:
+
+- Gantry: Clockwise rotation around the z-axis
+- Couch: Counter-clockwise rotation around the y-axis
+
 simple gantry rotation:
 [[/images/CoordinateSystem/RotatingGantry.gif]]
 
