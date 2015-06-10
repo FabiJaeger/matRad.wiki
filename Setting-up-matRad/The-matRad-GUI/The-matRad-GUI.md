@@ -24,7 +24,16 @@ The Workflow is initially used to load the patient data. After the adjustment of
 <a name="planParameters" /a>
 # Adjustment of the plan parameters
 In this section the plan parameters are adjusted before calculating the dose-influence-matrix.  
-To be written...
+
+| Parameter  	| Description  	|
+|---	|---	|
+| SAD 	| Source-axis distance (SAD), default value: 10000 mm 	|
+| bixel width 	| _Photons:_ width of a photon bixel. _Particles: lateral spot distance.|
+| Gantry angle  	| Here the set of desired gantry angles (in degree) can be specified. For the seperation of the values you can either use ',' of a space.  	|
+| Couch angle  	| Here the set of desired couch angles (in degree) can be specified. For the seperation of the values you can either use ',' of a space. Make sure that you always have the same amount of couch and gantry angles.	|
+| Radiation mode  	| You can choose between photons, protons and carbon ions.|
+| # Fractions  	| Here the desired number of fractions can be specified.|
+| Biological optimization  	| For carbon ions you can apply a biological optimization. You can choose between an optimization of the biological effect ('_effect_') or the RBE-weighted dose ('_RBExD_').  	|
 
 [[/images/GUI-Guide_planParametersGUIScreenshot.png ]]
 
