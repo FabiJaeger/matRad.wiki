@@ -2,9 +2,9 @@
 
 - [**About matRad**](about-matRad)
 	- [Features](#Features)
-	- [Development team](#Development team)
+	- [Development team](#DevelopmentTeam)
 	- [Contact](#Contact)
-	- [License and disclaimer](#License and disclaimer)
+	- [License and disclaimer](#LicenseAndDisclaimer)
 - [Setting up matRad](Setting up matRad)
 - [Technical Documentation](matRad-technical-documentation)
 
