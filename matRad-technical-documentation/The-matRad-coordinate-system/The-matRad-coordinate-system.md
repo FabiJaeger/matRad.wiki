@@ -1,3 +1,4 @@
+<a name="LPS" /a>
 ## LPS coordinates
 matRad uses the LPS (Left, Posterior, Superior) coordinate system
 
@@ -7,6 +8,7 @@ where the x-axis points towards the left patient-side, the y-axis towards the po
 
 [[/images/CoordinateSystem/LPS2.png]]
 
+<a name="rotation" /a>
 ## Gantry and couch rotation
 The rotation of the gantry (&#934;) and the couch (&#952;) are defined in the following way:
 
