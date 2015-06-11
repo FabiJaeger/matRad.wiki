@@ -10,10 +10,16 @@ The [stf struct](../The-stf-struct) uses both the LPS coordinate system and a be
 <a name="rayBixelConcept" /a>
 ##Ray and bixel concept
 
-To be written down!
+The irradiation geometry is organized to a ray and bixel concept which is schematically shown below.
 
 _Schematic visualization of the ray and bixel concept_
 [[/images/rayBixelConcept.png]]
+
+From a virtual radiation source (yellow) the target volume (red) within the patient (green) is covered by equidistant rays (black). Note that only a two dimensional cut through a three dimensional cone of rays is shown for clarity. In the iso center plane (not shown) the distance of the individual rays correpsonds to the bixel width (compare [pln struct](../The-pln-struct). For photons, the term bixel refers to a discrete rectenagular fluence element (the limits of the individual bixels are shown in dashed black). Together, all bixels cover the entire target volume.
+
+For 3D IMPT for particles, we have an additional degree of freedom, namely the particle energy to be considered. This is accounted for during the stf-struct generation by determining the depth of the target volume on individual rays and placing spots (black dots) accordingly.
+
+More information about the ray and bixel concept (though with slight variations in nomenclature) can be found in sections 2.3 and 2.5 [Nill (2001)](http://archiv.ub.uni-heidelberg.de/volltextserver/1802/).
 
 <a name="doseInfData" /a>
 #Dose influence data
