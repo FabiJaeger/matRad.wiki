@@ -17,3 +17,23 @@ As of now, all *.dcm files need to be located in the same folder (no subfolders)
 
 To start the import you first need to add the folder _dicomImport_ to your path. You can do so by: _right-click_ &#8594; _Add to Path_ (Make sure you are on the _dev_ branch, as the folder _dicomImport_ is not part of the _master_-branch).  
 Now you have access to the matRad-functions designated for the dicom import. To start the GUI you can simply type _matRad_importDicomGUI_ in your Command Window.
+
+You should see something like this:  
+[[/images/dicomImport/dicomImportGUI_empty.png]]
+
+<a name="step2" /a>
+## Completing the import
+
+Now you can choose your patient directory. Simply click the _Browse_ button and you can navigate to the desired directory. After choosing a folder, it will directly be analyzed for different patients, image series and structure sets.
+The Result will look something like this:  
+[[/images/dicomImport/dicomImportGUI_withPatients.png]]
+
+Now you can choose your patient, image series and structure set and click on _import_ to start the import.  
+You will see a waitbar pop-up:  
+[[/images/dicomImport/dicomImportGUI_waitbar.png]]
+
+You command window will show you the following output:  
+[[/images/dicomImport/dicomImportGUI_Output1.png]]  
+[[/images/dicomImport/dicomImportGUI_Output1.png]]
+
+After the import has finished, the imported data will be stored in a '_patientName_.mat' file inside you matRad folder. Now you can use this patient data set just like the ones provided with matRad.
