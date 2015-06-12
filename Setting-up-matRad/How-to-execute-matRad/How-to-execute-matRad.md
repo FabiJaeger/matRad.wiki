@@ -149,4 +149,4 @@ In the Command Window you will see the mean, maximum and minimum dose for every 
 <a name="step4" />
 ## Step 4: Import additional patient data
 
-This functionality is not yet fully supported
+The import of patient data stored in the DICOM format is currently under development and can be tested in the matRad/dev-branch. For more information about the usage of the import functions please check [this wiki page](The-dicom-import)
