@@ -32,8 +32,8 @@ Now you can choose your patient, image series and structure set and click on _im
 You will see a waitbar pop-up:  
 [[/images/dicomImport/dicomImportGUI_waitbar.png]]
 
-You command window will show you the following output:  
+Your command window will show you the following output:  
 [[/images/dicomImport/dicomImportGUI_Output1.png]]  
-[[/images/dicomImport/dicomImportGUI_Output1.png]]
+[[/images/dicomImport/dicomImportGUI_Output2.png]]
 
 After the import has finished, the imported data will be stored in a '_patientName_.mat' file inside you matRad folder. Now you can use this patient data set just like the ones provided with matRad.
