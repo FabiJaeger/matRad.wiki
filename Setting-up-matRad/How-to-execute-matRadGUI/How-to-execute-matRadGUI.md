@@ -4,6 +4,7 @@ To execute the matRad GUI using MATLAB you need to:
 2. [Start the matRad GUI](#step2)
 3. [Execute treatment planning](#step3)
 4. [Visualize resulting treatment plan](#step4)
+5. [Import additional patient data](#step5)
 
 If you prefer to use the _matRad.m_ script to execute matRad, check out the [matRad script tutorial](How-to-execute-matRad).  
 For more detailed information about the different features of the GUI you can take a look at the [matRad GUI overview.](The-matRad-GUI)
@@ -90,3 +91,8 @@ To calculate a DVH of all VOIs you can use the **Show DVH**-button in the Visual
 The DVH will be displayed in a new Figure:  
 
 [[/images/GUI-Guide_DVHScreenshot.png]]
+
+<a name="step5" />
+## Step 4: Import additional patient data
+
+The import of patient data stored in the DICOM format is currently under development and can be tested in the matRad/dev-branch. For more information about the usage of the import functions please check [this wiki page](The-dicom-import)
