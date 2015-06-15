@@ -28,7 +28,7 @@ Now you can choose your patient directory. Simply click the _Browse_ button and 
 The Result will look something like this:  
 [[/images/dicomImport/dicomImportGUI_withPatients.png]]
 
-Now you can choose your patient, image series and structure set and click on _import_ to start the import.  
+Now you can choose your patient, image series and structure set. On the right hand side you can see the resolution of the chosen image series. You can adjust these values to interpolate a cube with a new resolution (if your image series contains non-equally spaced slices you have to specify a resolution). Now you can click on _import_ to start the import.  
 You will see a waitbar pop-up:  
 [[/images/dicomImport/dicomImportGUI_waitbar.png]]
 
@@ -36,4 +36,7 @@ Your command window will show you the following output:
 [[/images/dicomImport/dicomImportGUI_Output1.png]]  
 [[/images/dicomImport/dicomImportGUI_Output2.png]]
 
-After the import has finished, the imported data will be stored in a '_patientName_.mat' file inside you matRad folder. Now you can use this patient data set just like the ones provided with matRad.
+After the import has finished, a 'Save as'-dialogue will open to save the imported data in a *.mat file.  
+[[/images/dicomImport/dicomImportGUI_savePatient.png]]
+
+Now you can use this patient data set just like the ones provided with matRad.
