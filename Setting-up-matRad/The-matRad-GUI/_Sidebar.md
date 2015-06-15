@@ -10,6 +10,7 @@
 		- [Adjustment of the plan parameters](#planParameters)
 		- [Adjustment of the optimization parameters](#optParameters)
 		- [Visualizing treatment plans](#visualization)
+	- [The dicom import](The-dicom-import)
 - [Technical Documentation](matRad-technical-documentation)
 
 

@@ -5,6 +5,7 @@
 	- [Step 1: Get a local copy](How-to-get-a-local-copy)
 	- Step 2: Execute matRad [script](How-to-execute-matRad) or [GUI](How-to-execute-matRadGUI)
 	- [Overview of the matRad GUI](The-matRad-GUI)
+	- [The dicom import](The-dicom-import)
 - [Technical Documentation](matRad-technical-documentation)
 
 

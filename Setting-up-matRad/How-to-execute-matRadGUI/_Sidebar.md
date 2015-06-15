@@ -10,6 +10,7 @@
 		- [4. Visualize resulting treatment plan](#step4)
 	- [How to execute the matRad script](How-to-execute-matRad)
 	- [Overview of the matRad GUI](The-matRad-GUI)
+	- [The dicom import](The-dicom-import)
 - [Technical Documentation](matRad-technical-documentation)
 
 

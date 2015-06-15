@@ -18,6 +18,7 @@
 		- [Step 4: Import additional patient data](#step4)
 	- [How to execute matRad GUI](How-to-execute-matRadGUI)
 	- [Overview of the matRad GUI](The-matRad-GUI)
+	- [The dicom import](The-dicom-import)
 - [Technical Documentation](matRad-technical-documentation)
 
 **Useful resources**  

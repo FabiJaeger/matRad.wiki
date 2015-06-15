@@ -7,6 +7,7 @@
 		- [Clone the Repository](#getCopy2)
 	- Step 2: Execute matRad [script](How-to-execute-matRad) or [GUI](How-to-execute-matRadGUI)
 	- [Overview of the matRad GUI](The-matRad-GUI)
+	- [The dicom import](The-dicom-import)
 - [Technical Documentation](matRad-technical-documentation)  
 
 
