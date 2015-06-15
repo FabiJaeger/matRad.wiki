@@ -59,14 +59,16 @@ After the optimization the treatment plan can be visualized within the GUI. Usin
 
 [[/images/doseVisParameter.png]]
 
-|   |   |   |
-|---|:-:|---|
-|**intensity**   |**Dose**   | [[/images/doseVisAxialEffect.png | width=250px]] [[/images/doseVisAxialEffect.png | width=250px]] [[/images/doseVisAxialEffect.png | width=250px]]  |
-|   |**effect**   | [[/images/doseVisAxialEffect.png | width=250px]]  |
-|   | **RBEWeightedDose**| [[/images/doseVisAxialRBExD.png | width=250px]] |
-|   | **RBE**| [[/images/doseVisAxialRBE.png | width=250px]] |
-|   | **alpha**| [[/images/doseVisAxialAlpha.png | width=250px]] |
-|   | **beta**| [[/images/doseVisAxialBeta.png | width=250px]] |
-|   | **RBETruncated10Perc**| [[/images/doseVisAxialRBEtruncated.png | width=250px]] |
-|**profile**   | **lateral**| [[/images/doseVisLateralProfile.png | width=250px]] |
-|   | **longitudinal**| [[/images/doseVisLongitudinalProfile.png | width=250px]] |
+| Type of plot  | Display option  | Plane  | Resulting image |
+|---|:-:|:-:|---|
+|**intensity**   |**Dose** | axial | [[/images/doseVisAxialIntensity.png | width=250px]] |
+|   | | sagital | [[/images/doseVisSagitalIntensity.png | width=250px]] |
+|   | | coronal | [[/images/doseVisCoronalIntensity.png | width=250px]] |
+|   |**effect** | axial | [[/images/doseVisAxialEffect.png | width=250px]]  |
+|   | **RBEWeightedDose** | axial | [[/images/doseVisAxialRBExD.png | width=250px]] |
+|   | **RBE** | axial | [[/images/doseVisAxialRBE.png | width=250px]] |
+|   | **alpha** | axial | [[/images/doseVisAxialAlpha.png | width=250px]] |
+|   | **beta** | axial | [[/images/doseVisAxialBeta.png | width=250px]] |
+|   | **RBETruncated10Perc** | axial | [[/images/doseVisAxialRBEtruncated.png | width=250px]] |
+|**profile**   | | **lateral** | [[/images/doseVisLateralProfile.png | width=250px]] |
+|   | | **longitudinal**| [[/images/doseVisLongitudinalProfile.png | width=250px]] |
