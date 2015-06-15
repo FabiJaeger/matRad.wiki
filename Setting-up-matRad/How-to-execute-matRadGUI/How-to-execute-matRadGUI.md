@@ -79,6 +79,7 @@ Once the dose calculation is completed you can start the fluence optimization by
 [[/images/GUI-Guide_fluenceOptOutputScreenshot.png]]
 
 To adjust the convergence criteria you can specify the _maximum number of iterations_ and the _convergence_ precision in the _Optimization Parameter_ section. Default values are: 1000 iterations and a precision of 10<sup>-3</sup>:  
+(Precision &#8801; |(_FuncValue<sub>old</sub>_&#8722;_FuncValue<sub>new</sub>_) / _FuncValue<sub>old</sub>_|)  
 [[/images/GUI-Guide_optimizationParameters2.png]]
 
 <a name="step3" /a>
