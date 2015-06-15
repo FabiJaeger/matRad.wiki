@@ -57,4 +57,16 @@ The optimization parameters regarding the volumes of interest (VOIs) are stored 
 After the optimization the treatment plan can be visualized within the GUI. Using the visualization parameters you can change the view:
 
 
-[ Screenshot!]
+[[/images/doseVisParameter.png]]
+
+|   |   |   |
+|---|:-:|---|
+|**intensity**   |**Dose**   |   |
+|   |**effect**   |   |
+|   | **RBEWeightedDose**| RBE&#215;dose  |
+|   | **RBE**|   |
+|   | **alpha**|   |
+|   | **beta**|   |
+|   | **RBETruncated10Perc**|   |
+|**profile**   | **lateral**|   |
+|   | **longitudinal**|   |
