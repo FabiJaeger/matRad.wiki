@@ -61,12 +61,12 @@ After the optimization the treatment plan can be visualized within the GUI. Usin
 
 |   |   |   |
 |---|:-:|---|
-|**intensity**   |**Dose**   |   |
-|   |**effect**   |   |
-|   | **RBEWeightedDose**| RBE&#215;dose  |
-|   | **RBE**|   |
-|   | **alpha**|   |
-|   | **beta**|   |
-|   | **RBETruncated10Perc**|   |
-|**profile**   | **lateral**|   |
-|   | **longitudinal**|   |
+|**intensity**   |**Dose**   | [[/images/doseVisAxialEffect.png | width=250px]] [[/images/doseVisAxialEffect.png | width=250px]] [[/images/doseVisAxialEffect.png | width=250px]]  |
+|   |**effect**   | [[/images/doseVisAxialEffect.png | width=250px]]  |
+|   | **RBEWeightedDose**| [[/images/doseVisAxialRBExD.png | width=250px]] |
+|   | **RBE**| [[/images/doseVisAxialRBE.png | width=250px]] |
+|   | **alpha**| [[/images/doseVisAxialAlpha.png | width=250px]] |
+|   | **beta**| [[/images/doseVisAxialBeta.png | width=250px]] |
+|   | **RBETruncated10Perc**| [[/images/doseVisAxialRBEtruncated.png | width=250px]] |
+|**profile**   | **lateral**| [[/images/doseVisLateralProfile.png | width=250px]] |
+|   | **longitudinal**| [[/images/doseVisLongitudinalProfile.png | width=250px]] |
