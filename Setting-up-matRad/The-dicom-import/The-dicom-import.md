@@ -21,7 +21,7 @@ Now you have access to the matRad-functions designated for the dicom import. To 
 You should see something like this:  
 [[/images/dicomImport/dicomImportGUI_empty.png]]
 
-<a name="step2" /a>
+<a name="step3" /a>
 ## Completing the import
 
 Now you can choose your patient directory. Simply click the _Browse_ button and you can navigate to the desired directory. After choosing a folder, it will directly be analyzed for different patients, image series and structure sets.
