@@ -78,6 +78,9 @@ Once the dose calculation is completed you can start the fluence optimization by
  
 [[/images/GUI-Guide_fluenceOptOutputScreenshot.png]]
 
+To adjust the convergence criteria you can specify the _maximum number of iterations_ and the _convergence_ precision in the _Optimization Parameter_ section. Default values are: 1000 iterations and a precision of 10<sup>-3</sup>:  
+[[/images/GUI-Guide_optimizationParameters2.png]]
+
 <a name="step3" /a>
 ## Visualize resulting treatment plan
 Once the fluence optimization has converged the resulting dose distribution will be displayed in the GUI. Here you can adjust the visualization parameters to display different slices/planes, use diffferent plot types, etc... 
