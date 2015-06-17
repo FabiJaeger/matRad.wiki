@@ -7,7 +7,7 @@
 	- [Dose influence matrix calculation](Dose influence-matrix-calculation)
 	- [Fluence optimization](Fluence-optimization)
 	- [Visualization](Visualization)		
-	- [**Additional information:**](#addInfo)
+	- [**Additional information:**](matRad-technical-documentation#addInfo)
 		- [Scientific publications covering matRad](matRad-publications)
 		- [matRad coordinate system](The-matRad-coordinate-system)
 		- [List of all matRad functions](List-of-all-matRad-functions)
