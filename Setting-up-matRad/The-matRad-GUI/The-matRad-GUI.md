@@ -58,7 +58,7 @@ To adjust the convergence criteria you can specify the _maximum number of iterat
 
 <a name="visualization" /a>
 # Visualizing treatment plans
-After the optimization the treatment plan can be visualized within the GUI. Using the visualization parameters you can change the view:
+After the optimization the treatment plan can be visualized within the GUI. Using the visualization parameters you can change the view. The radio buttons can be used to turn off/on the plotting of contours, dose (isolines) and isoline labels.
 
 
 [[/images/doseVisParameter.png]]
