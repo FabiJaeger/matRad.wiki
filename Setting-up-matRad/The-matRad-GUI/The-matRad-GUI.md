@@ -77,7 +77,7 @@ After the optimization the treatment plan can be visualized within the GUI. Usin
 |**profile**   | | **lateral** | [[/images/doseVisLateralProfile.png | width=250px]] |
 |   | | **longitudinal**| [[/images/doseVisLongitudinalProfile.png | width=250px]] |
 
-To visualize the sequencing process you can click the '_Show Sequencing_' button:
+To visualize the sequencing process you can click the '_Show Sequencing_' button. The number of stratification levels can be defined in the field below. _Note: As of now, the Show Sequencing on the visualizes the resulting MLC configurations depending on the number of stratification levels. The adjusted beamweights are not used to update the dose. This you can achieve using the script._
 [[/images/doseVisSequencing.png ]]
 
 To draw a DVH of the current treatment plan you can click the '_Show DVH_' button:
