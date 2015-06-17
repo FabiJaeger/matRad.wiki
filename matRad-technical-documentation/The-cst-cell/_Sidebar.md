@@ -11,7 +11,7 @@
 		- [Scientific publications covering matRad](matRad-publications)
 		- [matRad coordinate system](The-matRad-coordinate-system)
 		- [List of all matRad functions](List-of-all-matRad-functions)
-  	- [**Variables:**](#variables)
+  	- [**Variables:**](matRad-technical-documentation#variables)
 		- [Treatment plan information (pln-struct)](The-pln\-struct)
 		- [CT-data (ct-struct)](The-ct\-struct)
 		- [**Structure sets, inverse planning objectives, and other meta-information (cst-cell)**](The-cst-cell)
