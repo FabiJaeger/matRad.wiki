@@ -80,5 +80,5 @@ After the optimization the treatment plan can be visualized within the GUI. Usin
 To visualize the sequencing process you can click the '_Show Sequencing_' button:
 [[/images/doseVisSequencing.png ]]
 
-To draw a DVH of the current treatment plan you can click the '_Schow DVH_' button:
+To draw a DVH of the current treatment plan you can click the '_Show DVH_' button:
 [[/images/DVHVisScreenshot.png ]]
