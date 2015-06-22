@@ -66,7 +66,13 @@ Within this struct, matRad stores the objectives definied for inverse planning. 
 | **mean**  	        | All dose values inside this VOI are weighted with the specified, and normalized (see above), weighting factor (for this method no threshold dose is defined) and added to the objective function value.   	|
 | **EUD**  	                | EUD is the abbreviation for equivalent uniform dose. For this method a weighting factor and an exponent _a_ have to be defined. For the calculation of the objective function value the dose in each voxel is taken to the power of _a_. Then the sum of all these values is taken (&#8721; D<sub>i</sub><sup>a</sup> ) and divided by the number of voxels. The _a_-th root of this value is then multiplied with the weighting factor and added to the objective function value. |
 
-matRad distinguishes between different objectives according to the field **type**. The relative weighting of the objective within the overall objective function correpsonds to the first parameter; potential additional paramaters (e.g. a reference dose for the squared deviation dose or and exponent for EUD) are concatenated to the parameter vector. Below you see an example objective struct defining a squared devation objective with weighting factor 100 and a reference dose of 5 Gy.
+matRad distinguishes between different objectives according to the field **type**. The relative weighting of the objective within the overall objective function corresponds to the first parameter; potential additional parameters (e.g. a reference dose for the squared deviation dose or and exponent for EUD) are concatenated to the parameter vector. Below you see an example objective struct defining a squared devation objective with weighting factor 100 and a reference dose of 5 Gy.
 
 <a name="doseScreenshot" /a>
 [[/images/cstCellDoseParametersScreenshot.png]]
+
+<a name="defaultValues" /a>
+## Default _cst_-values
+
+The patient data contained within matRad (_BOXPHANTOM, HEAD_AND_NECK, LIVER, PROSTATE and TG119_) have default values defined within the _cst_-cell.  
+These values will are chosen to produce a reasonable treatment plan, when using coplanar and equidistant photon beams.  
