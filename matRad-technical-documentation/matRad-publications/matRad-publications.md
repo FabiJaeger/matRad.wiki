@@ -15,4 +15,4 @@ For references in scientific publications please use the following citation
 [matRad - Cisternas2015 (bibtex - .bib)](https://github.com/e0404/matRad/wiki/documents/Cisternas2015.bib)  
 [matRad - Cisternas2015 (RIS - .ris)](https://github.com/e0404/matRad/wiki/documents/Cisternas2015.ris)  
 [matRad - Cisternas2015 (Endnote - .txt)](https://github.com/e0404/matRad/wiki/documents/Cisternas2015.txt)  
-[matRad - Cisternas2015 (Comma Separated - .csv)](https://github.com/e0404/matRad/wiki/documents/Cisternas2015.csv) 
+[matRad - Cisternas2015 (Comma Separated - .csv)](https://github.com/e0404/matRad/wiki/documents/Cisternas2015.csv)
