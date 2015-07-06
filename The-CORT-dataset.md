@@ -6,10 +6,3 @@ It is comprised of datasets for a prostate case, a liver case, a head and neck c
 
 If you wish to take a look at the original data you can find it [here](http://dx.doi.org/10.5524/100110).  
 The dataset contains the original Digital Imaging and Communications in Medicine (DICOM) computed tomography (CT) scan, as well as the DICOM structure file. In addition the dose-influence matrix from a variety of beam/couch angle pairs is provided for each case.
-
-TO BE WRITTEN....
-- link to paper
-- description of data
-
-[link to dataset](http://dx.doi.org/10.5524/100110)
-[link to paper](http://dx.doi.org/10.1186/2047-217X-3-37)
