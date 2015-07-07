@@ -4,7 +4,7 @@ To get matRad runing you need to
 
 1. [get a local copy of matRad](How-to-get-a-local-copy)
 
-    afterwards you have two opens to run matRad
+Then you have two options to run matRad
 
 2. [Use the matRad GUI](How-to-execute-matRadGUI) or [Execute the matRad script](How-to-execute-matRad)
 
