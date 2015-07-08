@@ -100,4 +100,4 @@ The DVH will be displayed in a new Figure:
 <a name="step5" />
 ## Step 4: Import additional patient data
 
-The import of patient data stored in the DICOM format is currently under development and can be tested in the matRad/dev-branch. For more information about the usage of the import functions please check out [this wiki page](The-dicom-import).
+matRad supports the import of patient data stored in the DICOM format. A set of functions designed for this purpose can be found in the subfolder '_dicomImport_'. For more information about the usage of the import functions please check out [this wiki page](The-dicom-import).
