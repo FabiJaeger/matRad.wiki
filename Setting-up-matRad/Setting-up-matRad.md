@@ -2,13 +2,10 @@
 
 To get matRad runing you need to
 
-1. [get a local copy of matRad](How-to-get-a-local-copy)
+1. [Get a local copy of matRad](How-to-get-a-local-copy)
 
-Then you have two options to run matRad
-
+2. Choose whether you want to [use the matRad GUI](How-to-execute-matRadGUI) or [Execute the matRad script](How-to-execute-matRad)
 <a name="SetupStep2" /a>
-2. [Use the matRad GUI](How-to-execute-matRadGUI) or [Execute the matRad script](How-to-execute-matRad)
-
 
 ***
 
