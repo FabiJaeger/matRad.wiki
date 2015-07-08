@@ -37,12 +37,12 @@ On this page you can find an alphabetical list of all MATLAB functions, includin
 
   MATLAB function						| Short description
 :---------------------------------------------------------------|----------------------------------------
-[matRad_calcWaterEqD.m]() | Function to calculate the equivalent densities from a dicom ct that originally uses intensity values.
-[matRad_convRtssContours2Indices.m]() | Function to convert a polygon segmentation from an RT structure set into a binary segmentation as required within matRad's cst struct.
-[matRad_createCst.m]() | Function to create a cst struct upon dicom import.
-[matRad_importDicom.m]() | Wrapper function to import a predefined set of dicom files into matRad's native data formats.
-[matRad_importDicomCt.m]() | Function to import dicom ct data.
-[matRad_importDicomGUI.m]() | This function launches the GUI which can be used to execute the dicom import.
-[matRad_importDicomRtss.m]() | Function to read the data of the selected dicom RT structure set file into a matlab struct.
-[matRad_interpCtCube.m]() | Function to interpolate a 3D ct cube to a different resolution.
-[matRad_scanDicomImportFolder.m]() | Function to scan a folder for dicom data.
+[matRad_calcWaterEqD.m](https://github.com/e0404/matRad/blob/master/dicomImport/matRad_calcWaterEqD.m) | Function to calculate the equivalent densities from a dicom ct that originally uses intensity values.
+[matRad_convRtssContours2Indices.m](https://github.com/e0404/matRad/blob/master/dicomImport/matRad_convRtssContours2Indices.m) | Function to convert a polygon segmentation from an RT structure set into a binary segmentation as required within matRad's cst struct.
+[matRad_createCst.m](https://github.com/e0404/matRad/blob/master/dicomImport/matRad_createCst.m) | Function to create a cst struct upon dicom import.
+[matRad_importDicom.m](https://github.com/e0404/matRad/blob/master/dicomImport/matRad_importDicom.m) | Wrapper function to import a predefined set of dicom files into matRad's native data formats.
+[matRad_importDicomCt.m](https://github.com/e0404/matRad/blob/master/dicomImport/matRad_importDicomCt.m) | Function to import dicom ct data.
+[matRad_importDicomGUI.m](https://github.com/e0404/matRad/blob/master/dicomImport/matRad_importDicomGUI.m) | This function launches the GUI which can be used to execute the dicom import.
+[matRad_importDicomRtss.m](https://github.com/e0404/matRad/blob/master/dicomImport/matRad_importDicomRtss.m) | Function to read the data of the selected dicom RT structure set file into a matlab struct.
+[matRad_interpCtCube.m](https://github.com/e0404/matRad/blob/master/dicomImport/matRad_interpCtCube.m) | Function to interpolate a 3D ct cube to a different resolution.
+[matRad_scanDicomImportFolder.m](https://github.com/e0404/matRad/blob/master/dicomImport/matRad_scanDicomImportFolder.m) | Function to scan a folder for dicom data.
