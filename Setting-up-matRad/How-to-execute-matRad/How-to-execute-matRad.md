@@ -75,7 +75,7 @@ After the patient data is loaded you can execute the second Section to open the 
 
 In the GUI you can view the patient CT, change the plan parameters and adjust the optimization parameters.
 
-[[/images/initialGUIScreenshot.png | width = 650px]] 
+[[/images/GUI-Guide_loadedGUIScreenshot.png | width = 650px]] 
  
 The usage of the GUI is explained to more detail in the [matRadGUI tutorial](How to execute matRadGUI). Here we will focus on the "manual" execution of the matRad script. To "manually" change the optimization parameters you can adjust the _cst_-cell (see [cst-cell documentation](https://github.com/e0404/matRad/wiki/The-cst-cell) for more information).
 
@@ -131,7 +131,7 @@ Now you can visualize the resulting treatment plan using the GUI:
 In the GUI you can see the resulting dose distribution for the calculated treatment plan. You can choose which plane and slice should be displayed. You can also display a dose profile plot by changing the plot type from _intensity_ to _profile_.  
 If you have chosen a biological optimization, then you have several parameters you can choose to be displayed (e.g. RBE-weighted dose, biological effect, &#945; or &#946; values). 
 
-[[/images/visGUIScreenshot.png | width = 650px]]
+[[/images/GUI-Guide_optimizedGUIScreenshot.png | width = 650px]]
 
 <a name="DVH" />
 **8. calculate DVH**
