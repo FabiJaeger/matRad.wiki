@@ -14,11 +14,11 @@ Specifies the width (and height) of quadratic photon bixels (i.e. discrete fluen
 
 **pln.gantryAngles**
 
-Specifies the gantry angles as matlab vector according to the [matRad coordinate system](matRad-coordinate-system). 
+Specifies the gantry angles as matlab vector according to the [matRad coordinate system](The-matRad-coordinate-system). 
 
 **pln.couchAngles**
 
-Specifies the couch angles as matlab vector according to the [matRad coordinate system](matRad-coordinate-system). 
+Specifies the couch angles as matlab vector according to the [matRad coordinate system](The-matRad-coordinate-system). 
 
 **pln.numOfBeams**
 
