@@ -32,3 +32,4 @@ On this page you can find an alphabetical list of all MATLAB functions, includin
 [//]: # ( [**matRad_modCst.m**](matRad_modCst.m)					| GUI to edit the parameters set in the cst (e.g. min/max dose, penalty,...) )
 [//]: # ( [**matRad_optimize.m**](matRad_optimize.m) | Function uses the LBSGF algorithm to minimize the objective function with respect to the bixel weights and returns the optimized weights. )
 [//]: # ( [**matRad_visCtDose.m**](matRad_visCtDose.m)				| Function displays the patient ct and visualizes the dose distribution. Several options allow the visualization of different parameters. )
+
