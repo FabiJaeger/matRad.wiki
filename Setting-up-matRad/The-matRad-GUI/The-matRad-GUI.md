@@ -17,7 +17,7 @@ The matRad GUI consist of 6 main sections:
 
 <a name="workflow" /a>
 # Workflow
-The Workflow is initially used to load the patient data. After the adjustment of all parameters the dose calculation and the fluence optimization can be started from here:
+The Workflow is initially used to load the patient data. You can also start the [dicom import](The-dicom-import) from here. After the adjustment of all parameters the dose calculation and the fluence optimization can be started from here:
 
 [[/images/GUI-Guide_workflowGUIScreenshot.png ]]
 
