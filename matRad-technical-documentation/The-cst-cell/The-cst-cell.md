@@ -77,5 +77,3 @@ matRad distinguishes between different objectives according to the field **type*
 The patient data contained within matRad (_BOXPHANTOM, HEAD_AND_NECK, LIVER, PROSTATE and TG119_) have default values defined within the _cst_-cell. 
  
 These values are chosen to produce a reasonable treatment plan, when using coplanar and equidistant photon beams. They can be used as a reference point for more sophisticated treatment plans.
-
-_Note: As of now, only the matRad/dev-branch contains the "reasonable" cst-values. In the master branch only dummy values are used._  
