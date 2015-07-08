@@ -32,7 +32,7 @@ If the GUI is not empty, then there is a patient already loaded in your workspac
 
 ### Load patient data
 First you need to load the patient data. Therefore the matRad release contains the [CORT dataset](The-CORT-dataset). To import additional patient data have a look at the [DICOM import](The-dicom-import).  
-To load a patient click the **Load Data**-Button in the **Workflow**-section.  
+To load a patient click the **Load *.mat data**-Button in the **Workflow**-section.  
 The following window should open:  
 [[/images/GUI-Guide_loadDataGUIScreenshot.png]]  
 
