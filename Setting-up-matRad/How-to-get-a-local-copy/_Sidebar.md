@@ -5,7 +5,7 @@
 	- [**Step 1: Get a local copy**](How-to-get-a-local-copy)
 		- [Download the .zip folder](#getCopy1)
 		- [Clone the Repository](#getCopy2)
-	- Step 2: Execute matRad [script](How-to-execute-matRad) or [GUI](How-to-execute-matRadGUI)
+	- [Step 2:](Setting-up-matRad#SetupStep2) Execute matRad [script](How-to-execute-matRad) or [GUI](How-to-execute-matRadGUI)
 	- [Overview of the matRad GUI](The-matRad-GUI)
 	- [The dicom import](The-dicom-import)
 - [Technical Documentation](matRad-technical-documentation)  
