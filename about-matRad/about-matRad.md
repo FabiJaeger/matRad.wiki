@@ -29,6 +29,7 @@ matRad development is driven by the research group [Optimization Algorithms](htt
 * Mark Bangert ([DKFZ](http://www.dkfz.de))
 * Eduardo Cisternas ([Universidad Católica de Chile](http://fisicamedica.uc.cl/))
 * Hubert Gabrys ([DKFZ](http://www.dkfz.de))
+* Hendrik Heinrich ([DKFZ](http://www.dkfz.de))
 * Oliver Jäkel ([DKFZ](http://www.dkfz.de)/[HIT](http://www.klinikum.uni-heidelberg.de/Welcome.113005.0.html?&L=1)/[Heidelberg University Clinic](http://www.heidelberg-university-hospital.com/Radiation-Therapy.137.0.html))
 * Thomas Klinge ([DKFZ](http://www.dkfz.de))
 * Andrea Mairani ([CNAO](http://www.cnao.it/)/[HIT](http://www.klinikum.uni-heidelberg.de/Welcome.113005.0.html?&L=1))
