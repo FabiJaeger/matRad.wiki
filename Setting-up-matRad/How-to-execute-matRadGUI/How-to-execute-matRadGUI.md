@@ -46,10 +46,11 @@ Now you can start to adjust the plan parameters:
  
 | 	|
 |---	|
-| The SAD and bixel width can be adjusted but should already be set to reasonable values.  |
+| The SAD and bixel width, as well as the iso center, can be adjusted but should already be set to reasonable values.  |
 | To set the beam directions you have to select the according gantry and couch angles.  |
 | For the radiation mode you can choose photons, protons or carbon. |
 | If you set carbon as radiation mode you can activate the biological optimization. You can choose between an effect based optimization (_effect_) or the optimization of the RBE-weighted dose (_RBExD_). |  
+| For the radiation mode "photons" you have the option to run a MLC sequencing, where you can set the number of stratification levels and additionally you can run a direct aperture optimization. |
 
 [[/images/GUI-Guide_planParametersGUIScreenshot.png]]
 
@@ -59,8 +60,6 @@ _Note: Changing the VOI Type from OAR to target will lead to additional dose spo
  
 [[/images/GUI-Guide_optimizationParametersGUIScreenshot.png]] 
  
-You can also adjust the Maximum number of iterations and the convergence precision to increase the speed or improve the result of the fluence optimization.
-
 ### Calculate Dose influence matrix
 To start the calculation of the dose-influence-matrix you simply need to click the **Calculate DIJ**-button in the workflow:  
 
