@@ -130,7 +130,7 @@ When the sequencing is finished, the [result-struct](https://github.com/e0404/ma
 <a name="DAO" />
 **7. direct aperture optimization**
 
-For photon theraphy the multileaf collimator sequencing can be further refined by using direct aperture optimization, where leaf settings and aperture intensities are optimized simultaneously. This can result in a reduced number of collimator settings and number of monitor units.
+For photon therapy the multileaf collimator sequencing can be further refined by using direct aperture optimization, where leaf settings and aperture intensities are optimized simultaneously. This can result in a reduced number of collimator settings and number of monitor units.
 
 [[/images/daoScreenshot.png]]
 
