@@ -1,4 +1,4 @@
-To execute the matRad script using MATLAB you need to:
+﻿To execute the matRad script using MATLAB you need to:
 
 1. [Open matRad folder in MATLAB](#step1)
 2. [Set patient-specific parameters](#step2)
@@ -34,7 +34,11 @@ The lines 45-46 in the [screenshot](#parametersScreenshot) are used to set the g
 
 <a name="radMode" />
 **Selecting radiation mode**
-The Radiation mode can be set in line 50 in the [screenshot](#parametersScreenshot). You can choose between photons, protons and carbon. If you decide to use protons or carbon, it is possible to set the lateral spot spacing (line 44). When using carbon you can also choose between a physical optimization (_'none'_), an optimization of the biological effect (_'effect'_) or an optimization of the RBE-weighted dose (_'RBExD'_) by adjusting the parameter _pln.bioOptimization_ in line 51.
+The Radiation mode can be set in line 50 in the [screenshot](#parametersScreenshot). You can choose between photons, protons and carbon. 
+
+If you decide to use protons or carbon, it is possible to set the lateral spot spacing (line 44). When using carbon you can also choose between a physical optimization (_'none'_), an optimization of the biological effect (_'effect'_) or an optimization of the RBE-weighted dose (_'RBExD'_) by adjusting the parameter _pln.bioOptimization_ in line 51.
+
+In case you choose photons it is possible to run an additional MLC sequencing by setting _pln.runSequencing_ and direct aperture optimization is accessible through _pln.runDAO_. 
 
 The desired number of fractions can be set in line 52 in the [screenshot](#parametersScreenshot).
 
@@ -54,8 +58,10 @@ The matRad.m script can now be executed step by step:
 4. [dose calculation](#doseCalc)
 5. [inverse planning for IMRT](#invPlanning)
 6. [sequencing](#sequencing)
-7. [visualization of the resulting treatment plan](#resultVis)
-8. [calculate DVH](#DVH)
+7. [direct aperture optimization](#DAO)
+8. [visualization of the resulting treatment plan](#resultVis)
+9. [calculate DVH](#DVH)
+10. [show quality indicators](#quality)
 
 To evaluate a single section you have to "activate" it (left mouse-click inside section) and then use "ctrl + enter" or use right mouse-click -> Evaluate Current Section.
 
@@ -115,14 +121,21 @@ During this process, the current objective function value is displayed:
 <a name="sequencing" />
 **6. sequencing**
 
-For photon IMRT the application of a multileaf collimator is necessary. By sequencing the applicable dose distribution can be simulated. The third input of _matRad_engelLeafSequencing(wOpt,stf,**7**,0)_ is the number of stratification levels. You can adjust this number to use the number of levels you want.
+For photon IMRT the application of a multileaf collimator is necessary. By sequencing the applicable dose distribution can be simulated. The fourth input of _matRad_engelLeafSequencing(resultGUI,stf,dij,**7**)_ is the number of stratification levels. You can adjust this number to use the number of levels you want.
 
 [[/images/sequencingScreenshot.png]]
 
 When the sequencing is finished, the [result-struct](https://github.com/e0404/matRad/wiki/The-result-struct) is updated.
 
+<a name="DAO" />
+**7. direct aperture optimization**
+
+For photon theraphy the multileaf collimator sequencing can be further refined by using direct aperture optimization, where leaf settings and aperture intensities are optimized simultaneously. This can result in a reduced number of collimator settings and number of monitor units.
+
+[[/images/daoScreenshot.png]]
+
 <a name="resultVis" />
-**7. visualization of the resulting treatment plan**
+**8. visualization of the resulting treatment plan**
 
 Now you can visualize the resulting treatment plan using the GUI:
 
@@ -134,7 +147,7 @@ If you have chosen a biological optimization, then you have several parameters y
 [[/images/GUI-Guide_optimizedGUIScreenshot.png | width = 650px]]
 
 <a name="DVH" />
-**8. calculate DVH**
+**9. calculate DVH**
 
 In this section the Dose-Volume-Histograms are calculated and visualized.
 
@@ -142,9 +155,16 @@ In this section the Dose-Volume-Histograms are calculated and visualized.
 
 [[/images/DVHVisScreenshot.png | width = 650px]]
 
-In the Command Window you will see the mean, maximum and minimum dose for every VOI.
+<a name="quality" />
+**10. show quality indicators**
 
-[[/images/DVHOutputScreenshot.png]]
+Now you can execute the following section to evaluate the quality of the radiation plan. 
+
+[[/images/qualityScreenshot.png]]
+
+In the Command Window you will see the mean, maximum and minimum dose for every VOI. Additionally the dose and dose-volume coefficient for several confidence levels are displayed.
+
+[[/images/qualityOutputScreenshot.png]]
 
 <a name="step4" />
 ## Step 4: Import additional patient data

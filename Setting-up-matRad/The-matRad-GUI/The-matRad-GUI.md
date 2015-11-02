@@ -32,8 +32,11 @@ In this section the plan parameters are adjusted before calculating the dose-inf
 | Gantry angle  	| Here the set of desired gantry angles (in degree) can be specified. For the seperation of the values you can either use ',' or a space ' '.  	|
 | Couch angle  	| Here the set of desired couch angles (in degree) can be specified. For the seperation of the values you can either use ',' or a space ' '. Make sure that you always have the same amount of couch and gantry angles.	|
 | Radiation mode  	| You can choose between photons, protons and carbon ions.|
+| IsoCenter | Use this to set the iso center (in mm). |
 | # Fractions  	| Here the desired number of fractions can be specified.|
 | Biological optimization  	| For carbon ions you can apply a biological optimization. You can choose between an optimization of the biological effect ('_effect_') or the RBE-weighted dose ('_RBExD_').  	|
+| Run Sequencing | Check this if you want to run a MLC sequencing. The number of stratification levels used for the optimization can be adjusted. |
+| Run Direct Aperture Optimization | Check this if you want to run an additional direct aperture optimization. |
 
 [[/images/GUI-Guide_planParametersGUIScreenshot.png ]]
 
