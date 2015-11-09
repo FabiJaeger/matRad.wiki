@@ -130,8 +130,7 @@ When the sequencing is finished, the [result-struct](https://github.com/e0404/ma
 <a name="DAO" />
 **7. direct aperture optimization**
 
-For photon therapy the multileaf collimator sequencing can be further refined by using direct aperture optimization, where leaf settings and aperture intensities are optimized simultaneously. This can result in a reduced number of collimator settings and number of monitor units.
-
+For photon therapy the multileaf collimator sequencing can be further refined by using an experimental gradient-based direct aperture optimization algorithm, where leaf settings and aperture intensities are optimized simultaneously. Further information inclduing references about the direct aperture optimization algorithm can be found directly in the source code or in the [technical documentation about the fluence optimization](https://github.com/e0404/matRad/wiki/Fluence-optimization).
 [[/images/daoScreenshot.png]]
 
 <a name="resultVis" />
