@@ -17,8 +17,6 @@
 
 **[matRad coordinate system](The-matRad-coordinate-system)**
 
-**[List of all matRad functions](List-of-all-matRad-functions)**
-
 **[The CORT dataset](The-CORT-dataset)**
 
 <a name="variables" /a>
