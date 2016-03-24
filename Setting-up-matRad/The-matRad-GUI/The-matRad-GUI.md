@@ -53,12 +53,6 @@ The optimization parameters regarding the volumes of interest (VOIs) are stored 
 | Penalty  	| For the objective function value a weighted sum is calculated. The penalty value corresponds to the weighting factor for this VOI with respect to the defined constraint (e.g. overdosing). By adjusting this value you can stress the importance of these constraints with respect to each other.|
 | Parameters  	| For _square underdosing_, _square overdosing_ and _square deviation_ this value corresponds to the threshold dose above/below which the penalty will apply. For the _mean_-option this value is not needed, as the mean dose within this VOI will be minimized. For the _EUD_ method the parameter corresponds to the exponent.  	|
 
-[[/images/GUI-Guide_optimizationParametersGUIScreenshot.png ]]
-
-To adjust the convergence criteria you can specify the _maximum number of iterations_ and the _convergence_ precision in the _Optimization Parameter_ section. Default values are: 1000 iterations and a precision of 10<sup>-3</sup>:  
-(Precision &#8801; |(_FuncValue<sub>old</sub>_&#8722;_FuncValue<sub>new</sub>_) / _FuncValue<sub>old</sub>_|)  
-[[/images/GUI-Guide_optimizationParameters2.png]]
-
 <a name="visualization" /a>
 # Visualizing treatment plans
 After the optimization the treatment plan can be visualized within the GUI. Using the visualization parameters you can change the view. The radio buttons can be used to turn off/on the plotting of contours, dose (isolines) and isoline labels.
