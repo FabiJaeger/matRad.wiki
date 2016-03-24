@@ -76,11 +76,6 @@ After the optimization the treatment plan can be visualized within the GUI. Usin
 |**profile**   | | **lateral** | [[/images/doseVisLateralProfile.png | width=250px]] |
 |   | | **longitudinal**| [[/images/doseVisLongitudinalProfile.png | width=250px]] |
 
-## Sequencing
-To visualize the sequencing process you can click the '_Show Sequencing_' button. The number of stratification levels can be defined in the field below. After the sequencing you can visualize the _"sequencing dose"_ using the Display options.
-
-[[/images/doseVisSequencing.png ]]
-
 ## DVH
 To draw a DVH of the current treatment plan you can click the '_Show DVH_' button:
 [[/images/DVHVisScreenshot.png ]]
