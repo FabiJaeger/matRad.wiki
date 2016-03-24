@@ -12,7 +12,6 @@
 		- [**matRad coordinate system**](The-matRad-coordinate-system)
 			- [LPS coordinates](#LPS)
 			- [Gantry and couch rotation](#rotation)
-		- [List of all matRad functions](List-of-all-matRad-functions)
 		- [The CORT dataset](The-CORT-dataset)
   	- [Variables:](matRad-technical-documentation#variables)
 		- [Treatment plan information (pln-struct)](The-pln\-struct)
