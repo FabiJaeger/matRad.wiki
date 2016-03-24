@@ -1,47 +1,68 @@
-﻿matRad is an open source software for radiation treatment planning of intensity-modulated photon, proton, and carbon ion therapy. matRad is developed for educational and research purposes; it is entirely written in [MATLAB](http://www.mathworks.com/products/matlab).  
-For more information about this project check out our [matRad overview.](https://github.com/e0404/matRad/wiki/documents/matRad.pdf)
+matRad is an open source software for radiation treatment planning of intensity-modulated photon, proton, and carbon ion therapy. matRad is developed for educational and research purposes. It is entirely written in <a href="http://www.mathworks.com/products/matlab">MATLAB</a>.
 
-<a name="Features" />
-## Features
-matRad comprises
-* MATLAB functions to model the entire treatment planning workflow,
-* Example patient data 
-* Physical and biological base data for all required computations.
+<h2>
+<a id="features" class="anchor" href="#features" aria-hidden="true"><span class="octicon octicon-link"></span></a>Features</h2>
 
-In particular. we provide functionalities for
-* Ray tracing
-* Photon dose calculation
-* Proton dose calculation
-* Carbon ion dose calculation (including 3D RBE modeling)
-* Inverse planning (based on physical dose, biological effect, or RBE-weighted dose)
-* Multileaf collimator sequencing
-* Basic treatment plan visualization and evaluation
+<p>matRad comprises</p>
 
-matRad is constantly evolving. If you are looking for a special feature do not hesitate and get in touch.
+<ul>
+<li>MATLAB functions to model the entire treatment planning workflow</li>
+<li>Example patient data</li>
+<li>Physical and biological base data for all required computations</li>
+</ul>
 
-<a name="Contact" />
-## Contact
-If you have any questions or wish to contribute to the development of matRad you can either write an email to matrad@dkfz.de, use the GitHub functionalities to file a new issue, or directly fork the matRad repository and send pull requests with your own custom developments. What are you waiting for?
+<p>In particular we provide functionalities for</p>
 
-<a name="DevelopmentTeam" />
-## Development team
-matRad development is driven by the research group [Optimization Algorithms](http://www.dkfz.de/radopt) within the [Division of Medical Physics in Radiation Oncology](http://www.dkfz.de/en/medphys) at the [German Cancer Research Center DKFZ](http://www.dkfz.de) in [Heidelberg](https://goo.gl/maps/BBo2E). Contributors at the German Cancer Research Center and beyond include
-* Mark Bangert ([DKFZ](http://www.dkfz.de))
-* Eduardo Cisternas ([Universidad Católica de Chile](http://fisicamedica.uc.cl/))
-* Hubert Gabrys ([DKFZ](http://www.dkfz.de))
-* Hendrik Heinrich ([DKFZ](http://www.dkfz.de))
-* Oliver Jäkel ([DKFZ](http://www.dkfz.de)/[HIT](http://www.klinikum.uni-heidelberg.de/Welcome.113005.0.html?&L=1)/[Heidelberg University Clinic](http://www.heidelberg-university-hospital.com/Radiation-Therapy.137.0.html))
-* Thomas Klinge ([DKFZ](http://www.dkfz.de))
-* Andrea Mairani ([CNAO](http://www.cnao.it/)/[HIT](http://www.klinikum.uni-heidelberg.de/Welcome.113005.0.html?&L=1))
-* Hans-Peter Wieser ([DKFZ](http://www.dkfz.de))
-* Peter Ziegenhein ([ICR](http://www.icr.ac.uk/))
+<ul>
+<li>Ray tracing</li>
+<li>Photon dose calculation</li>
+<li>Proton dose calculation</li>
+<li>Carbon ion dose calculation (including 3D RBE modeling)</li>
+<li>Inverse planning (based on physical dose and biological effect)</li>
+<li>Multileaf collimator sequencing</li>
+<li>Basic treatment plan visualization and evaluation</li>
+</ul>
 
-We are actively looking for beta testers that can provide external feedback on our code and developers that would like to take an active role in the future. Do not hesitate and get in touch.
+<p>matRad is constantly evolving. If you are looking for a special feature do not hesitate and <a href="mailto:matrad@dkfz.de?Subject=matRad" target="_top">get in touch</a>.</p>
 
-<a name="LicenseAndDisclaimer" />
-## License and disclaimer
-matRad is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+<h2>
+<a id="documentation" class="anchor" href="#documentation" aria-hidden="true"><span class="octicon octicon-link"></span></a>Documentation</h2>
 
-matRad is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+<p>A <a href="https://github.com/e0404/matRad/wiki">Wiki</a> documentation is under constant development.</p>
 
-You will receive a copy of the GNU General Public License in the file license.txt along with matRad. If not, see <http://www.gnu.org/licenses/>.
+<h2>
+<a id="contact" class="anchor" href="#contact" aria-hidden="true"><span class="octicon octicon-link"></span></a>Contact</h2>
+
+<p>If you have any questions or wish to contribute to the development of matRad you can either write an email to <a href="mailto:matrad@dkfz.de">matrad@dkfz.de</a>, use the GitHub functionalities to file a new issue, or directly fork the matRad repository and send pull requests with your own custom developments. What are you waiting for?</p>
+
+<h2>
+<a id="development-team" class="anchor" href="#development-team" aria-hidden="true"><span class="octicon octicon-link"></span></a>Development team</h2>
+
+<p>matRad development is driven by the research group <a href="http://www.dkfz.de/radopt">Optimization Algorithms</a> within the <a href="http://www.dkfz.de/en/medphys">Division of Medical Physics in Radiation Oncology</a> at the <a href="http://www.dkfz.de">German Cancer Research Center DKFZ</a> in <a href="https://goo.gl/maps/BBo2E">Heidelberg</a>. Contributors at the German Cancer Research Center and beyond include</p>
+
+<ul>
+<li>Mark Bangert (<a href="http://www.dkfz.de">DKFZ</a>)</li>
+<li>Eduardo Cisternas (<a href="http://fisicamedica.uc.cl/">Universidad Cat&oacute;lica de Chile</a>)</li>
+<li>Hubert Gabrys (<a href="http://www.dkfz.de">DKFZ</a>)</li>
+<li>Oliver Jäkel (<a href="http://www.dkfz.de">DKFZ</a>/<a href="http://www.klinikum.uni-heidelberg.de/Welcome.113005.0.html?&amp;L=1">HIT</a>/<a href="http://www.heidelberg-university-hospital.com/Radiation-Therapy.137.0.html">Heidelberg University Clinic</a>)</li>
+<li>Thomas Klinge (<a href="http://www.dkfz.de">DKFZ</a>)</li>
+<li>Andrea Mairani (<a href="http://www.cnao.it/">CNAO</a>/<a href="http://www.klinikum.uni-heidelberg.de/Welcome.113005.0.html?&amp;L=1">HIT</a>)</li>
+<li>Henning Mescher (<a href="http://www.dkfz.de">DKFZ</a>)</li>
+<li>Hans-Peter Wieser (<a href="http://www.dkfz.de">DKFZ</a>)</li>
+<li>Peter Ziegenhein (<a href="http://www.icr.ac.uk/">ICR</a>)</li>
+</ul>
+
+<p>We are actively looking for beta testers that can provide external feedback on our code and developers that would like to take an active role in the future. Do not hesitate and <a href="mailto:matrad@dkfz.de?Subject=matRad" target="_top">get in touch</a>.</p>
+
+<h2>
+<a id="license-and-disclaimer" class="anchor" href="#license-and-disclaimer" aria-hidden="true"><span class="octicon octicon-link"></span></a>License and disclaimer</h2>
+
+<p>matRad is offered as a compilation with the Ipopt software package for large-scale nonlinear optimization. All the elements of the compilation of matRad and Ipopt are free software. You can redistribute and/or modify matRad’s source code provided as files with .m and .mat extension under the terms of the GNU GENERAL PUBLIC LICENSE Version 3 (GPL v3). You can also add to matRad the Ipopt functionality by using the precompiled mex files of the Ipopt optimizer in object code version which are licensed under the Eclipse Public License Version 1.0 (EPL v1.0), also made available for download via <a href="https://projects.coin-or.org/Ipopt">https://projects.coin-or.org/Ipopt</a>.</p>
+
+<p>In addition, we provide a matlab standalone version of the compilation of matRad and Ipopt, where the files of matRad and Ipopt are licensed under GPL v3 and EPL v1.0 respectively. The matlab standalone version is meant to be used by students for learning and practicing scientific programming.</p>
+
+<p>matRad is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.</p>
+
+<p>Please note that we treat the compilation of matRad and Ipopt as separate and independent works (or modules, components, programs). Therefore, to the best of our understanding, the compilation of matRad and Ipopt is subject to the "Mere Aggregation" exception in section 5 of the GNU v3 and the exemption from "Contributions" in section 1. b) ii) of the EPL v1.0. Should this interpretation turn out to be not in compliance with the applicable laws in force, we have provided you with an additional permission under GNU GPL version 3 section 7 to allow you to use the work resulting from combining matRad with Ipopt.</p>
+
+<p>You will receive a copy of the GPL v3  and a copy of the EPL v1.0 in the file LICENSES.txt along with the compilation. If not, see <a href="http://www.gnu.org/licenses/">http://www.gnu.org/licenses/</a> and/or <a href="http://opensource.org/licenses/EPL-1.0/">http://opensource.org/licenses/EPL-1.0/</a>.</p>
