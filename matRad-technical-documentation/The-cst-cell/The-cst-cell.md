@@ -67,10 +67,7 @@ Within this struct, matRad stores the objectives and constraints definied for in
 | **EUD**  	                | EUD is the abbreviation for equivalent uniform dose. For this method a weighting factor and an exponent _a_ have to be defined. For the calculation of the objective function value the dose in each voxel is taken to the power of _a_. Then the sum of all these values is taken (&#8721; D<sub>i</sub><sup>a</sup> ) and divided by the number of voxels. The _a_-th root of this value is then multiplied with the weighting factor and added to the objective function value. |
 | **Min/max DVH objective**  	                | Only deviations from  |
 
-matRad distinguishes between different objectives according to the column **obj. / const.**. The relative weighting of the objective within the overall objective function corresponds to the column **penalty**; potential dose reference parameters are to be specified in the column **dose** (e.g. a reference dose for the squared deviation dose). 
-
-<a name="doseScreenshot" /a>
-[[/images/cstCellDoseParametersScreenshot.png]]
+matRad distinguishes between different objectives according to the column **obj. / const.**. The relative weighting of the objective within the overall objective function corresponds to the column **penalty**; potential dose reference parameters are to be specified in the column **dose** (e.g. a reference dose for the squared deviation dose). the exponent for the EUD objective/constraint goes into the column **EUD**, and the volume parameter for DVH objectives/constraints can be specified in the column **volume**. The column **robustness** is only available in a special research version. 
 
 <a name="defaultValues" /a>
 ## Default _cst_-values
