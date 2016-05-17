@@ -24,6 +24,10 @@ Specifies the total number of all rays, i.e. dij.totalNumOfRays = sum(dij.numOfR
 
 Specifies the total number of bixels over all beams.
 
+**dij.numOfScenarios**
+
+Number of scenarios considered during dose calculation. Usually, only one scenario is used. In a special research mode, however, it is possible to compute dose on multiple 4D CT phases, considering iso center shifts or range uncertainties.
+
 **dij.bixelNum**
 
 Lists the bixel number in an individual beam for all columns in the precomputed influence data. Together with _dij.rayNum_ and _dij.beamNum_ this information facilitates an easy assignment of columns of the influence data to the [stf struct](The-stf-struct).
@@ -38,15 +42,15 @@ Lists the beam number for all columns in the precomputed influence data.  Togeth
 
 **dij.physicalDose**
 
-Pre-computed dose influence matrix with _dij.numOfVoxels_ rows and _dij.totalNumOfBixels_ columns. This matrix specifies the dose contribution from every bixel to every voxel, stored with matlab's built-in double preciion sparse matrix format.
+Pre-computed dose influence matrix with _dij.numOfVoxels_ rows and _dij.totalNumOfBixels_ columns stored within a cell array. This matrix specifies the dose contribution from every bixel to every voxel, stored with matlab's built-in double preciion sparse matrix format.
 
 **dij.mAlphaDose**
 
-Pre-computed alpha*dose matrix with _dij.numOfVoxels_ rows and _dij.totalNumOfBixels_ columns, stored with matlab's built-in double preciion sparse matrix format. This matrix is only computed for biological optimization, where this information is required to compute dose-averaged alpha cubes which are in turn required for three-dimensional RBE modeling.
+Pre-computed alpha*dose matrix with _dij.numOfVoxels_ rows and _dij.totalNumOfBixels_ columns, stored with matlab's built-in double preciion sparse matrix format within a cell array. This matrix is only computed for biological optimization, where this information is required to compute dose-averaged alpha cubes which are in turn required for three-dimensional RBE modeling.
 
 **dij.mSqrtBetaDose**
 
-Pre-computed ssqrt(beta)*dose matrix with _dij.numOfVoxels_ rows and _dij.totalNumOfBixels_ columns, stored with matlab's built-in double preciion sparse matrix format. This matrix is only computed for biological optimization, where this information is required to compute dose-averaged alpha cubes which are in turn required for three-dimensional RBE modeling.
+Pre-computed ssqrt(beta)*dose matrix with _dij.numOfVoxels_ rows and _dij.totalNumOfBixels_ columns, stored with matlab's built-in double preciion sparse matrix format within a cell array. This matrix is only computed for biological optimization, where this information is required to compute dose-averaged alpha cubes which are in turn required for three-dimensional RBE modeling.
 
 _Screenshot of the dij-struct:_  
 [[/images/dij-struct.png]]
