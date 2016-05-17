@@ -37,7 +37,7 @@ The VOI type specifies how the volume is considered during treatment planning:
 <a name="VoxInd" /a>
 ## Voxel indices
 
-The indices of all voxels (of the [CT-cube](The-ct-struct)) that are covered by the VOI are stored in a vector (see [cst-cell](#cell)). I.e. we store the segmetation for the VOI as a binary mask, the polygon contour data is not part of matRad's standard data sets.
+The indices of all voxels (of the [CT-cube](The-ct-struct)) that are covered by the VOI are stored in a vector (see [cst-cell](#cell)) within a cell array. I.e. we store the segmetation for the VOI as a binary mask, the polygon contour data is not part of matRad's standard data sets.
 As the same voxel can be covered by more than one VOI, an overlap priority (see [tissue parameters](#TissParam)) is defined to handle potential discrepancies when calculating the objective function value and generating the [stf](The-stf-struct) struct.
 
 <a name="TissParam" /a>
@@ -56,20 +56,20 @@ Note that the tissue class, &#945;, and &#946; are only considered during biolog
 <a name="DoseParam" /a>
 ## Dose objectives
 
-Within this struct, matRad stores the objectives definied for inverse planning. matRad supports inverse planning based on the minimization of a weighted sum of objectives. The following kind of individual objectives, are currently supported:
+Within this struct, matRad stores the objectives and constraints definied for inverse planning. matRad supports inverse planning based on the minimization of a weighted sum of objectives subject to non-linear yet differentiable hard constraints. The following kind of individual objectives, are currently supported:
 
 |   Type	        |   Effect on the objective function	|
 |---	                |---	|
-| **square underdosing**  	| Only dose values lower than the threshold dose for this VOI are considered for the objective function. The deviations are squared, multiplied with the weighting factor and added to the objective function value. The penalty is normalized to the number of voxels per VOI.  	|
-| **square overdosing**  	| Only dose values larger than the threshold dose for this VOI are considered for the objective function. The deviations are squared, multiplied with the weighting factor and added to the objective function value. The penalty is normalized to the number of voxels per VOI.  	  	|
-| **square deviation**  	| All deviation from a reference dose for this VOI are considered for the objective function. All deviations are squared, multiplied with the weighting factor and added to the objective function value. The penalty is normalized to the number of voxels per VOI.  	  	|
-| **mean**  	        | All dose values inside this VOI are weighted with the specified, and normalized (see above), weighting factor (for this method no threshold dose is defined) and added to the objective function value.   	|
+| **square underdosing**  	| Only dose values lower than the threshold dose for this VOI are considered for the objective function. The deviations are squared, multiplied with the penalty factor and added to the objective function value. The penalty is normalized to the number of voxels per VOI.  	|
+| **square overdosing**  	| Only dose values larger than the threshold dose for this VOI are considered for the objective function. The deviations are squared, multiplied with the penalty factor and added to the objective function value. The penalty is normalized to the number of voxels per VOI.  	  	|
+| **square deviation**  	| All deviation from a reference dose for this VOI are considered for the objective function. All deviations are squared, multiplied with the penalty factor and added to the objective function value. The penalty is normalized to the number of voxels per VOI.  	  	|
+| **mean**  	        | All dose values inside this VOI are weighted with the specified, and normalized (see above), penalty factor and added to the objective function value.   	|
 | **EUD**  	                | EUD is the abbreviation for equivalent uniform dose. For this method a weighting factor and an exponent _a_ have to be defined. For the calculation of the objective function value the dose in each voxel is taken to the power of _a_. Then the sum of all these values is taken (&#8721; D<sub>i</sub><sup>a</sup> ) and divided by the number of voxels. The _a_-th root of this value is then multiplied with the weighting factor and added to the objective function value. |
+| **Min/max DVH objective** | Only deviations from the reference dose over/under a reference volume are considered according to [Wu & Mohan (2000 Medical Physics)](http://scitation.aip.org/content/aapm/journal/medphys/27/4/10.1118/1.598932).|
 
-matRad distinguishes between different objectives according to the field **type**. The relative weighting of the objective within the overall objective function corresponds to the first parameter; potential additional parameters (e.g. a reference dose for the squared deviation dose or and exponent for EUD) are concatenated to the parameter vector. Below you see an example objective struct defining a squared devation objective with weighting factor 100 and a reference dose of 5 Gy.
+The definition of constraints on the minimum and maximum dose, on the minimum and maximum mean dose, on dose volume points or the EUD within an organ can be done in a similar way via the same interface. Just select the according constraints in the column **obj. / const.** and fill in the required parameters.
 
-<a name="doseScreenshot" /a>
-[[/images/cstCellDoseParametersScreenshot.png]]
+matRad distinguishes between different objectives according to the column **obj. / const.**. The relative weighting of the objective within the overall objective function corresponds to the column **penalty**; potential dose reference parameters are to be specified in the column **dose** (e.g. a reference dose for the squared deviation dose). the exponent for the EUD objective/constraint goes into the column **EUD**, and the volume parameter for DVH objectives/constraints can be specified in the column **volume**. The column **robustness** is only available in a special research version. 
 
 <a name="defaultValues" /a>
 ## Default _cst_-values
