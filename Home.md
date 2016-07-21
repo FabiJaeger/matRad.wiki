@@ -15,7 +15,7 @@ This wiki is the main source of information for users working with, and develope
 
 If you like video lectures and tutorials you can also have a look at the recording of the matRad webinar at the brown bag medical physics seminar at Massachusetts General hospital on [youtube](https://www.youtube.com/watch?v=40_n7BIqLdw).
 
-[![matRad webinar recording](https://img.youtube.com/vi/40_n7BIqLdw/0.jpg)](https://www.youtube.com/watch?v=40_n7BIqLdw)
+[![matRad webinar recording](https://raw.githubusercontent.com/e0404/matRad/gh-pages/images/matRadWebinar.png)](https://www.youtube.com/watch?v=40_n7BIqLdw)
 
  [1]: about-matRad
  [2]: Setting-up-matRad
