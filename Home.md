@@ -11,6 +11,10 @@ This wiki is the main source of information for users working with, and develope
  [[About matRad|about-matRad]]   | [[Quick Setup|Setting-up-matRad]]|[[Technical Documentation|matRad-technical-documentation]] 
  Introducing matRad - what it does | A how-to guide to successfully running matRad | Technical documentation on matRad and its functions  
 
+## matRad webinar
+
+If you like video lectures and tutorials you can also have a look at the recording of the matRad webinar at the brown bag medical physics seminar at Massachusetts General hospital on [youtube](https://www.youtube.com/watch?v=40_n7BIqLdw).
+
 [![matRad webinar recording](https://img.youtube.com/vi/40_n7BIqLdw/0.jpg)](https://www.youtube.com/watch?v=40_n7BIqLdw)
 
  [1]: about-matRad
