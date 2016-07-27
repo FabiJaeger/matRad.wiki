@@ -13,7 +13,7 @@ where the x-axis points towards the left patient-side, the y-axis towards the po
 <a name="voxelCoords" /a>
 ## Coordinates of voxels
 
-To enable fast access, we follow the convention that the center of the most right, anterior, inferior voxel in a cube has the coordinates (resolution.x|resolution.y|resolution.z). Consequently, the most right, anterior, inferior corner of the most right, anterior, inferior voxel is **not** located at (0|0|0) but at (resolution.x/2|resolution.y/2|resolution.z/2).
+To enable fast access, we follow the convention that the center of the most right, anterior, inferior voxel in a cube has the coordinates (resolution.x|resolution.y|resolution.z). Consequently, the most right, anterior, inferior corner of the most right, anterior, inferior voxel is **not** located at (0|0|0) but at (resolution.x/2|resolution.y/2|resolution.z/2). Note that Matlab has the inconvenient convention to display values along the first dimension of a twodimensional array (myArray = rand(numOfElements1,numOfElements2)) along the vertical direction in a twodimensional plot (e.g. imagesc(myArray) will show numOfElelents1 along the vertical direction, i.e. the y axis according to intuition). To account for that we have to make a permutation when accessing data in threedimensional cubes (e.g. valueXYZ = my3dArray(yIxmxIxmzIx)).
 
 <a name="rotation" /a>
 ## Gantry and couch rotation
