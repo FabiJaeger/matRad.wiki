@@ -1,0 +1,38 @@
+﻿Provider: John Wiley & Sons, Ltd
+Content:text/plain; charset="UTF-8"
+
+TY  - JOUR
+AU  - Wieser, Hans-Peter
+AU  - Cisternas, Eduardo
+AU  - Wahl, Niklas
+AU  - Ulrich, Silke
+AU  - Stadler, Alexander
+AU  - Mescher, Henning
+AU  - Müller, Lucas-Raphael
+AU  - Klinge, Thomas
+AU  - Gabrys, Hubert
+AU  - Burigo, Lucas
+AU  - Mairani, Andrea
+AU  - Ecker, Swantje
+AU  - Ackermann, Benjamin
+AU  - Ellerbrock, Malte
+AU  - Parodi, Katia
+AU  - Jäkel, Oliver
+AU  - Bangert, Mark
+TI  - Development of the open-source dose calculation and optimization toolkit matRad
+JO  - Medical Physics
+JA  - Med. Phys.
+VL  - 44
+IS  - 6
+SN  - 2473-4209
+UR  - http://dx.doi.org/10.1002/mp.12251
+DO  - 10.1002/mp.12251
+SP  - 2556
+EP  - 2568
+KW  - DICOM
+KW  - dose calculation
+KW  - inverse planning
+KW  - optimization
+KW  - radiation therapy
+PY  - 2017
+ER  - 
