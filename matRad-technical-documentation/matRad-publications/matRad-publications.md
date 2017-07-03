@@ -19,3 +19,10 @@ For references in scientific publications please use the following citation
 [matRad - Cisternas2015 (RIS - .ris)](https://github.com/e0404/matRad/wiki/documents/Cisternas2015.ris)  
 [matRad - Cisternas2015 (Endnote - .txt)](https://github.com/e0404/matRad/wiki/documents/Cisternas2015.txt)  
 [matRad - Cisternas2015 (Comma Separated - .csv)](https://github.com/e0404/matRad/wiki/documents/Cisternas2015.csv)
+______________________________________________________________________________
+
+[matRad - Wieser2017 (plain text - . txt)](https://github.com/e0404/matRad/wiki/documents/Wieser2017.txt)  
+[matRad - Wieser2017 (BibTeX - .bib)](https://github.com/e0404/matRad/wiki/documents/Wieser2017.bib)  
+[matRad - Wieser2017 (RIS - .ris)](https://github.com/e0404/matRad/wiki/documents/Wieser2017.ris)     
+[matRad - Wieser2017 (Endnote - .enw)](https://github.com/e0404/matRad/wiki/documents/Wieser2017.enw) 
+ 
