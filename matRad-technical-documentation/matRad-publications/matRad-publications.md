@@ -1,7 +1,9 @@
 ## Papers
-The following Paper was submitted to the [2015 world congress on medical physics & biomedical engineering](http://wc2015.org/) by Eduardo Cisternas Jimenéz:
-
+The first paper about matRad was submitted to the [2015 world congress on medical physics & biomedical engineering](http://wc2015.org/) by Eduardo Cisternas Jimenéz:
 [matRad – a multi-modality open source 3D treatment planning toolkit](https://github.com/e0404/matRad/wiki/documents/matRad_Full_Paper_Eduardo.pdf) 
+
+The second article reports on its progressive developments and provides a comparison against validated treatment planning systems. 
+[Development of the open-source dose calculation and optimization toolkit matRad](https://www.ncbi.nlm.nih.gov/pubmed/28370020) 
 
 ## Presentations
 Eduardo Cisternas Jimenéz also held a talk on the subject as part of a DKFZ-internal Seminar:
