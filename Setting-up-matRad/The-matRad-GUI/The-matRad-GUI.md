@@ -7,11 +7,11 @@ The matRad GUI consists of 6 main sections:
 | Section	| Content  	|
 |---	|---	|
 | [Workflow](#workflow)  | These are the main steps that need to be executed for treatment planning. |
-| [Plan Parameters](#planParameters)  | Here the plan parameters like beam direction and radiation mode can be selected. |
+| [Plan](#planParameters)  | Here the plan parameters like beam direction and radiation mode can be selected. |
 | Command Window  	| Here the output of the Command Window is displayed inside the GUI. |
-| [Optimization Parameters](#optParameters) | Using the optimization parameters the constraints of the VOIs can be adjusted. |
-| [Visualization Parameter](#visualization)  | Here the visualization can be adjusted to show different planes/slices of plot types. |
-| Visualization  | The information specified in the Visualization Parameters is displayed in this section. |
+| [Objectives & contraints](#optParameters) | Using the optimization parameters the constraints of the VOIs can be adjusted. |
+| [Visualization](#visualization)  | Here the visualization can be adjusted to show different planes/slices of plot types. |
+| Viewing  | The information specified in the Visualization Parameters is displayed in this section. |
 
 [[/images/GUI-Guide_optimizedGUIScreenshot.png | width=650px]]
 
