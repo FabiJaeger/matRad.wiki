@@ -1,8 +1,8 @@
-The pln struct holds the meta information about the radiation treatment plan in the following fields
+The pln struct holds the meta information about the radiation treatment plan in the following fields.
 
 **pln.SAD**
 
-Specifies the source to axis distance of the virtual radiation source to the iso center in [mm]. Note that beam divergence is currently only modeled for photons; protons and carbon ions specify a parallel beam geometry.
+Specifies the source-to-axis distance of the virtual radiation source to the iso center in [mm]. Note that beam divergence is currently only modeled for photons; protons and carbon ions specify a parallel beam geometry.
 
 **pln.isocenter**
 
@@ -10,7 +10,7 @@ Specifies the iso center of the treatment plan in voxel coordinates within the c
 
 **pln.bixelWidth**
 
-Specifies the width (and height) of quadratic photon bixels (i.e. discrete fluence elements). For particles, this paramteres specifies the lateral spot distance.
+Specifies the width (and height) of quadratic photon bixels (i.e. discrete fluence elements). For particles, this parameter specifies the lateral spot distance.
 
 **pln.gantryAngles**
 
