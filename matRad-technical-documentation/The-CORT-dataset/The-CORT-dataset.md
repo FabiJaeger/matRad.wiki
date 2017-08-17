@@ -1,4 +1,4 @@
-The matRad release includes five patient data sets. Consequently everybody can start treatment planning out of the box without the need for own data. Besides a simple box phantom, matRad also features the four data sets that have been published as the [CORT dataset](http://dx.doi.org/10.1186/2047-217X-3-37). 
+The matRad release includes five patient datasets. Consequently everybody can start treatment planning out of the box without the need for own data. Besides a simple box phantom, matRad also features the four data sets that have been published as the [CORT dataset](http://dx.doi.org/10.1186/2047-217X-3-37). 
 
 The [CORT dataset](http://dx.doi.org/10.1186/2047-217X-3-37) (_common optimization for radiation therapy_) is an open dataset intended to be used by researchers when developing and contrasting radiation treatment planning optimization algorithms.  
 
