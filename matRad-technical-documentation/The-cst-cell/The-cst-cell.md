@@ -31,7 +31,7 @@ The VOI type specifies how the volume is considered during treatment planning:
 | VOI type | handling during treatment planning |
 | :---------: | :--------------------------------: |
 | _**TARGET**_ | The VOI will be covered with spot positions (protons / carbon ions) and bixels (photons)  as defined in the [stf](The-stf-struct) struct. During the fluence optimization it will be considered according to the defined [dose objectives](#DoseParam). |
-| _**OAR**_ | The VOI will not be coveres with spot positions or bixels. During the fluence optimization it will be considered according to the defined [dose objectives](#DoseParam). |
+| _**OAR**_ | The VOI will not be covered with spot positions or bixels. During the fluence optimization it will be considered according to the defined [dose objectives](#DoseParam). |
 | _**IGNORED**_ | The VOI will not be considered during the treatment planning. |
 
 <a name="VoxInd" /a>
@@ -56,7 +56,7 @@ Note that the tissue class, &#945;, and &#946; are only considered during biolog
 <a name="DoseParam" /a>
 ## Dose objectives
 
-Within this struct, matRad stores the objectives and constraints definied for inverse planning. matRad supports inverse planning based on the minimization of a weighted sum of objectives subject to non-linear yet differentiable hard constraints. The following kind of individual objectives, are currently supported:
+Within this struct, matRad stores the objectives and constraints defined for inverse planning. matRad supports inverse planning based on the minimization of a weighted sum of objectives subject to non-linear yet differentiable hard constraints. The following kind of individual objectives, are currently supported:
 
 |   Type	        |   Effect on the objective function	|
 |---	                |---	|
@@ -69,7 +69,7 @@ Within this struct, matRad stores the objectives and constraints definied for in
 
 The definition of constraints on the minimum and maximum dose, on the minimum and maximum mean dose, on dose volume points or the EUD within an organ can be done in a similar way via the same interface. Just select the according constraints in the column **obj. / const.** and fill in the required parameters.
 
-matRad distinguishes between different objectives according to the column **obj. / const.**. The relative weighting of the objective within the overall objective function corresponds to the column **penalty**; potential dose reference parameters are to be specified in the column **dose** (e.g. a reference dose for the squared deviation dose). the exponent for the EUD objective/constraint goes into the column **EUD**, and the volume parameter for DVH objectives/constraints can be specified in the column **volume**. The column **robustness** is only available in a special research version. 
+matRad distinguishes between different objectives according to the column **obj. / const.**. The relative weighting of the objective within the overall objective function corresponds to the column **penalty**; potential dose reference parameters are to be specified in the column **dose** (e.g. a reference dose for the squared deviation dose). The exponent for the EUD objective/constraint goes into the column **EUD**, and the volume parameter for DVH objectives/constraints can be specified in the column **volume**. The column **robustness** is only available in a special research version. 
 
 <a name="defaultValues" /a>
 ## Default _cst_-values
