@@ -16,7 +16,7 @@
 
 <a name="ray" \a>
 ## stf.ray substructure
-The _stf.ray_ substructure contains the information about the position and orientation of each ray / bixel for a single beam
+The _stf.ray_ substructure contains the information about the position and orientation of each ray / bixel for a single beam.
 
 
 _Screenshot of the stf.ray substructure:_  
