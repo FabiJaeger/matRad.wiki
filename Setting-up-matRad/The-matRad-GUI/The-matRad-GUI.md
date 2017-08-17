@@ -2,7 +2,7 @@ The GUI is used for the treatment plan visualization and the adjustment of the p
 
 <a name="overview" /a>
 # Overview of the GUI
-The matRad GUI consist of 6 main sections:
+The matRad GUI consists of 6 main sections:
 
 | Section	| Content  	|
 |---	|---	|
