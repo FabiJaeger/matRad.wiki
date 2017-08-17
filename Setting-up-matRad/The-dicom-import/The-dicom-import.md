@@ -1,6 +1,6 @@
 ## Disclaimer
 
-Even though DICOM data is supposed to be highly standardized it still features substantial variation. Consequently it is very difficult for us to eliminate all bugs in matRad's DICOM import. As of June 2015 we have a beta version included in matRad which has been thoroughly tested using data from our center(s). We would like to remind all users to take utmost care when running a matRad DICOM import and double check the imported ct data in the [ct-struct](The-ct\-struct) and structure sets in the [cst-cell array](The-cst-cell). If you do find any bugs help us improve matRad's DICOM import and [drop us a line](https://github.com/e0404/matRad/issues).
+Even though DICOM data is supposed to be highly standardized it still features substantial variation. Consequently it is very difficult for us to eliminate all bugs in matRad's DICOM import. As of June 2015 we have a beta version included in matRad which has been thoroughly tested using data from our center(s). We would like to remind all users to take utmost care when running a matRad DICOM import and double check the imported ct data in the [ct-struct](The-ct\-struct) and structure sets in the [cst-cell array](The-cst-cell). If you do find any bugs, help us improve matRad's DICOM import and [drop us a line](https://github.com/e0404/matRad/issues).
 
 ## Importing patient data
 
@@ -27,7 +27,7 @@ You should see something like this:
 ## Completing the import
 
 Now you can choose your patient directory. Simply click the _Browse_ button and you can navigate to the desired directory. After choosing a folder, it will directly be analyzed for different patients, image series and structure sets.
-The Result will look something like this:  
+The result will look something like this:  
 [[/images/dicomImport/dicomImportGUI_withPatients.png]]
 
 Now you can choose your patient, image series and structure set. On the right hand side you can see the resolution of the chosen image series. You can adjust these values to interpolate a cube with a new resolution. Downsampling the CT makes sense in order to restrict matRad's memory usage. If your image series contains non-equally spaced slices you have to specify a resolution. Now you can click on _import_ to start the import.  
