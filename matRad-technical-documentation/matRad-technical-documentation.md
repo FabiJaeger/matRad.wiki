@@ -10,7 +10,7 @@
 
 **[Visualization](Visualization)**
 
-<a name="addInfo" /a>
+<a name="addInfo" a>
 ## Additional information
 
 **[Scientific publications covering matRad](matRad-publications)**
@@ -19,7 +19,7 @@
 
 **[The CORT dataset](The-CORT-dataset)**
 
-<a name="variables" /a>
+<a name="variables" a>
 ##[[https://rawgit.com/wiki/e0404/matRad/images/matrad_blank.svg | height = 25px]]'s most important Matlab variables
 
 **[pln-struct](The-pln\-struct)**
