@@ -12,7 +12,7 @@
 
 <a name="addInfo" />
 
-##Additional information
+#Additional information
 
 **[Scientific publications covering matRad](matRad-publications)**
 
