@@ -1,6 +1,6 @@
 ﻿The constraints of all defined volumes of interest (VOIs) are stored inside the [cst-cell](#cell). It is structured as follows:
 
-<a name="cell" /a>
+<a name="cell" />
 _Screenshot of the cst-cell:_  
 [[/images/cstCellScreenshot.png]]
 
