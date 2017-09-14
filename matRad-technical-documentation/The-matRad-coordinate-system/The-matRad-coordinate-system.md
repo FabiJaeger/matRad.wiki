@@ -1,4 +1,5 @@
 <a name="LPS" /a>
+
 ## LPS coordinates
 matRad uses the LPS (Left, Posterior, Superior) coordinate system
 
