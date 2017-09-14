@@ -9,12 +9,14 @@ Even though DICOM data is supposed to be highly standardized it still features s
 3. [Completing the import](#step3)
 
 
-<a name="step1" /a>
+<a name="step1" />
+
 ## Preparing the patient data for import
 
 As of now, all *.dcm files need to be located in the same folder (no subfolders) for the import to work. That includes all ct-images and the structure files. It is possible to have DICOM data for multiple patients in this folder, as you are able to specify a patient, ct-series and structure set later during the import.
 
-<a name="step2" /a>
+<a name="step2" />
+
 ## Starting the import GUI
 
 To start the import you first need to add the folder _dicomImport_ to your path. You can do so by: _right-click_ &#8594; _Add to Path_.  
@@ -23,7 +25,8 @@ Now you have access to the matRad-functions designated for the dicom import. To 
 You should see something like this:  
 [[/images/dicomImport/dicomImportGUI_empty.png]]
 
-<a name="step3" /a>
+<a name="step3" />
+
 ## Completing the import
 
 Now you can choose your patient directory. Simply click the _Browse_ button and you can navigate to the desired directory. After choosing a folder, it will directly be analyzed for different patients, image series and structure sets.
