@@ -1,9 +1,5 @@
 The pln struct holds the meta information about the radiation treatment plan in the following fields.
 
-**pln.SAD**
-
-Specifies the source-to-axis distance of the virtual radiation source to the iso center in [mm]. Note that beam divergence is currently only modeled for photons; protons and carbon ions specify a parallel beam geometry.
-
 **pln.isocenter**
 
 Specifies the iso center of the treatment plan in voxel coordinates within the ct.cube. By default, the iso center is calculated as the center of gravity of all voxels belonging to structures that have been modeled as target volume in the [cst struct](The-cst-cell).
@@ -43,6 +39,7 @@ Specifies the type of biological optimization. _none_ corresponds to a conventio
 **pln.numOfFractions**
 
 Specifies the number of fractions. Note that this parameter only needs to be set for biological treatment planning for carbon ions, where the optimization process is based on the fraction dose and not based on the overall dose.
-
+**pln.runDAO**
+**pln.machine**
 _Screenshot of the pln-struct:_  
 [[/images/pln-struct.png]]
