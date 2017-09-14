@@ -14,6 +14,7 @@
 |   **6**	| [**Dose objectives**](#DoseParam) | Structure containing information about the constraints used to calculate the objective function value |
 
 <a name="VolInd" />
+
 ## VOI index
 
 All defined VOIs are enumerated starting with 0.
