@@ -39,7 +39,10 @@ Specifies the type of biological optimization. _none_ corresponds to a conventio
 **pln.numOfFractions**
 
 Specifies the number of fractions. Note that this parameter only needs to be set for biological treatment planning for carbon ions, where the optimization process is based on the fraction dose and not based on the overall dose.
+
 **pln.runDAO**
+
 **pln.machine**
+
 _Screenshot of the pln-struct:_  
 [[/images/pln-struct.png]]
