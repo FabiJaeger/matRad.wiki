@@ -9,7 +9,7 @@ To execute the matRad GUI using MATLAB you need to:
 If you prefer to use the _matRad.m_ script to execute matRad, check out the [matRad script tutorial](How-to-execute-matRad).  
 For more detailed information about the different features of the GUI you can take a look at the [matRad GUI overview.](The-matRad-GUI)
 
-<a name="step1" /a>
+<a name="step1" />
 ## Open matRad folder in MATLAB
 
 To use matRad you need to open the matRad folder in MATLAB.
