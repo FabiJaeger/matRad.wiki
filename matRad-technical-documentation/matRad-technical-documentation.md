@@ -11,7 +11,7 @@
 **[Visualization](Visualization)**
 
 <a name="addInfo" a>
-#Additional information
+##Additional information
 
 **[Scientific publications covering matRad](matRad-publications)**
 
