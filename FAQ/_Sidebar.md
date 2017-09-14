@@ -1,4 +1,4 @@
-﻿[**Home**](Home) > [**matRad Setup Guide**](Setting-up-matRad)
+﻿[**Home**](Home) 
 
 - [About matRad](about-matRad)
 - [Setting up matRad](Setting-up-matRad)
