@@ -10,7 +10,7 @@
 
 **[Visualization](Visualization)**
 
-<a name="addInfo" /a>
+<a name="addInfo" />
 
 ##Additional information
 
