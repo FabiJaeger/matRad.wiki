@@ -1,7 +1,8 @@
 ﻿The constraints of all defined volumes of interest (VOIs) are stored inside the [cst-cell](#cell). It is structured as follows:
 
 <a name="cell" /a>
- _Screenshot of the cst-cell:_  
+
+_Screenshot of the cst-cell:_  
 [[/images/cstCellScreenshot.png]]
 
 | Column | Content | Description |
@@ -13,7 +14,7 @@
 |   **5**	| [**Tissue parameters**](#TissParam) | Structure containing information about the tissue of the VOI and it's overlap priority |
 |   **6**	| [**Dose objectives**](#DoseParam) | Structure containing information about the constraints used to calculate the objective function value |
 
-<a name="VolInd" />
+<a name="VolInd" /a>
 
 ## VOI index
 
