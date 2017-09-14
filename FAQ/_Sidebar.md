@@ -1,7 +1,6 @@
 ﻿[**Home**](Home) 
 
 - [About matRad](about-matRad)
-- [Setting up matRad](Setting-up-matRad)
 - [Technical Documentation](matRad-technical-documentation)
 
 **Useful resources**  
