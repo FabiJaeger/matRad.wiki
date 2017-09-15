@@ -5,7 +5,7 @@
 3. [Execute inverse planning](#step3)
 4. [Import additional patient data](#step4)
 
-If you prefer to only use the GUI to execute matRad, check out the [matRadGUI tutorial](How to execute matRadGUI).
+If you prefer to only use the GUI to execute matRad, check out the [matRadGUI tutorial](How-to-execute-matRadGUI).
 
 <a name="step1" />
 ## Step 1: Open matRad folder in MATLAB
