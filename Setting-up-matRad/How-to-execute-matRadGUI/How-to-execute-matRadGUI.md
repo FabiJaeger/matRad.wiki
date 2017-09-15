@@ -42,7 +42,7 @@ The following window should open:
 Here you can select which patient file (*.mat) you want to load. Upon opening the *.mat file the patient data is loaded into the GUI:  
 On the right side of the GUI you should see the patient-CT with the defined VOIs. On the left side the optimization parameter table should now be filled.
 
-[[/images/GUI-Guide_loadedGUIScreenshot2.png | width=650px]]
+[[/images/GUI-Guide_loadedGUIScreenshot_liver.PNG | width=650px]]
 
 ### Set plan parameters
 Now you can start to adjust the plan parameters: 
@@ -84,7 +84,7 @@ In addition the progress is displayed in the Command Window:
 ### Execute fluence optimization
 Once the dose calculation is completed you can start the fluence optimization by clicking the **Calc. influence Mx**-button in the workflow section. The iterations of the optimization are displayed in the Command Window:
  
-[[/images/GUI-Guide_fluenceOptOutputScreenshot2.png]]
+[[/images/GUI-Guide_fluenceOptOutputScreenshot.png]]
 
 To adjust the convergence criteria you can specify the _maximum number of iterations_ and the _convergence_ precision in the _Optimization Parameter_ section. Default values are: 1000 iterations and a precision of 10<sup>-3</sup>:  
 (Precision &#8801; |(_FuncValue<sub>old</sub>_&#8722;_FuncValue<sub>new</sub>_) / _FuncValue<sub>old</sub>_|)  
@@ -99,11 +99,8 @@ Once the fluence optimization has converged the resulting dose distribution will
 
 To calculate a DVH of all VOIs and to see the quality indicators(which contains the mean/max/min dose for each VOI) you can use the **Show DVH**-button in the Visualization Parameter section. :  
 
-[[/images/GUI-Guide_DVHOutputScreenshot.png]]
+[[/images/DVHVisScreenshot.png]]
 
-The DVH will be displayed in a new Figure:  
-
-[[/images/GUI-Guide_DVHScreenshot.png]]
 
 <a name="step5" />
 
