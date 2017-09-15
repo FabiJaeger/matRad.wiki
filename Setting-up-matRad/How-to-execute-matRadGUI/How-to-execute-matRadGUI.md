@@ -99,11 +99,8 @@ Once the fluence optimization has converged the resulting dose distribution will
 
 To calculate a DVH of all VOIs and to see the quality indicators(which contains the mean/max/min dose for each VOI) you can use the **Show DVH**-button in the Visualization Parameter section. :  
 
-[[/images/GUI-Guide_DVHOutputScreenshot.png]]
+[[/images/DVHVisScreenshot.png]]
 
-The DVH will be displayed in a new Figure:  
-
-[[/images/GUI-Guide_DVHScreenshot.png]]
 
 <a name="step5" />
 
