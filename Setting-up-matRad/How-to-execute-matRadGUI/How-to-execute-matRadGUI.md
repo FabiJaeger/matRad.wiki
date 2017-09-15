@@ -25,7 +25,7 @@ The function to run the matRad GUI is called "_matRadGUI.m_".
 To start the GUI select _matRadGUI.m_ from your current folder and run it (_right-click &#8594; run_ or _F9_) or simply type "_matRadGUI_" in your command window.  
 Now the empty GUI should be opened:
 
-[[/images/GUI-Guide_emptyGUIScreenshot.png | width=650px]]
+[[/images/GUI-Guide_emptyGUIScreensho.png | width=650px]]
 
 If the GUI is not empty, then there is a patient already loaded in your workspace. To get an empty GUI you can clear your workspace and restart the GUI. However this is not necessary as you can simply load a new patient.
 
