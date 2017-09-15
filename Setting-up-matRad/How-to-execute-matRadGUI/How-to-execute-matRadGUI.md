@@ -42,7 +42,7 @@ The following window should open:
 Here you can select which patient file (*.mat) you want to load. Upon opening the *.mat file the patient data is loaded into the GUI:  
 On the right side of the GUI you should see the patient-CT with the defined VOIs. On the left side the optimization parameter table should now be filled.
 
-[[/images/GUI-Guide_loadedGUIScreenshot_liver.png | width=650px]]
+[[/images/GUI-Guide_loadedGUIScreenshot_liver.PNG | width=650px]]
 
 ### Set plan parameters
 Now you can start to adjust the plan parameters: 
