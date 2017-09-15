@@ -84,7 +84,7 @@ In addition the progress is displayed in the Command Window:
 ### Execute fluence optimization
 Once the dose calculation is completed you can start the fluence optimization by clicking the **Calc. influence Mx**-button in the workflow section. The iterations of the optimization are displayed in the Command Window:
  
-[[/images/GUI-Guide_fluenceOptOutputScreenshot2.png]]
+[[/images/GUI-Guide_fluenceOptOutputScreenshot2.PNG]]
 
 To adjust the convergence criteria you can specify the _maximum number of iterations_ and the _convergence_ precision in the _Optimization Parameter_ section. Default values are: 1000 iterations and a precision of 10<sup>-3</sup>:  
 (Precision &#8801; |(_FuncValue<sub>old</sub>_&#8722;_FuncValue<sub>new</sub>_) / _FuncValue<sub>old</sub>_|)  
